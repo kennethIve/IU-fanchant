@@ -523,12 +523,25 @@
      -------------------------------------------------------------------------- */
   async function fetchSongParsed(song) {
     if (state.songCache.has(song.id)) return state.songCache.get(song.id);
-    const res = await fetch(song.file);
-    if (!res.ok) throw new Error('無法讀取歌詞檔案');
-    const rawMd = await res.text();
-    const parsed = FanchantParser.parseSong(rawMd);
-    state.songCache.set(song.id, parsed);
-    return parsed;
+    try {
+      const res = await fetch(song.file);
+      if (res.ok) {
+        const rawMd = await res.text();
+        // Guard against HTML 404 pages returned with 200 status
+        if (!rawMd.trim().toLowerCase().startsWith('<!doctype html')) {
+          const parsed = FanchantParser.parseSong(rawMd);
+          state.songCache.set(song.id, parsed);
+          return parsed;
+        }
+      }
+    } catch (_) {}
+
+    if (song.raw) {
+      const parsed = FanchantParser.parseSong(song.raw);
+      state.songCache.set(song.id, parsed);
+      return parsed;
+    }
+    throw new Error('無法讀取歌詞檔案');
   }
 
   function applyPhoneticModeForSong(layers) {

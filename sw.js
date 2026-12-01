@@ -1,15 +1,12 @@
-const CACHE_NAME = 'ouruhk-fanchants-v3';
+const CACHE_NAME = 'ouruhk-fanchants-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
-
   './manifest.webmanifest',
   './assets/css/styles.css',
-
   './assets/js/romanize-kr.js',
   './assets/js/parser.js',
   './assets/js/app.js',
-
   './assets/img/ouruhk.ico',
   './assets/img/ouruhk_logo_1.png',
   './assets/img/ouruhk_logo.png',

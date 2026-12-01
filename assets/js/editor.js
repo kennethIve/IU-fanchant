@@ -268,7 +268,8 @@
       ? JSON.parse(JSON.stringify(studio.catalog))
       : { site: { title: 'OurUhk • 我們IU香港後援會' }, setlists: [], songs: [] };
 
-    const parsed = FanchantParser.parseSong(getFullMarkdown());
+    const md = getFullMarkdown();
+    const parsed = FanchantParser.parseSong(md);
     const meta = collectCurrentMeta();
     const yt = FanchantParser.extractYouTubeInfo(meta.youtube, meta.start);
 
@@ -292,7 +293,8 @@
         roman: parsed.layers.roman,
         chant: parsed.layers.chant
       },
-      timestamps: parsed.timestamps.map((t) => t.label)
+      timestamps: parsed.timestamps.map((t) => t.label),
+      raw: md
     };
 
     const existingIdx = baseCatalog.songs.findIndex((s) => s.id === meta.id);
