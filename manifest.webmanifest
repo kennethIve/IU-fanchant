@@ -1,0 +1,16 @@
+{
+  "name": "OurUhk • IU 演唱會應援及空耳指南",
+  "short_name": "IU 應援指南",
+  "description": "我們IU香港後援會整理之演唱會純黑護眼應援及廣東話空耳指南",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "assets/img/ouruhk_logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

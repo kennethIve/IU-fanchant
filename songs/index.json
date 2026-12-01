@@ -1,0 +1,581 @@
+{
+  "site": {
+    "title": "OurUhk • 我們IU香港後援會",
+    "subtitle": "IU 演唱會應援及廣東話空耳指南",
+    "updated": "2026-11-30"
+  },
+  "setlists": [
+    {
+      "id": "all",
+      "name": "全部歌曲",
+      "badge": "20 首",
+      "description": "完整收錄 OurUhk 整理之 IU 應援及空耳曲目"
+    },
+    {
+      "id": "hereh-hk",
+      "name": "香港場演唱會順序",
+      "badge": "HEREH",
+      "description": "按香港場演唱會實際演出順序排列（包括開場 Holssi 及特別獻唱《長夜》），現場切歌最順手",
+      "song_ids": [
+        "02_holssi",
+        "18_JamJam",
+        "17_Ah_puh",
+        "04_BBIBBI",
+        "06_blueming",
+        "07_eight",
+        "05_celebrity",
+        "08_Holdmyhand",
+        "09_I_stan_U",
+        "10_Havana",
+        "12_Meaning_of_You",
+        "00_Through_the_night_cantonese_ver",
+        "13_Through_the_Night",
+        "15_shopper",
+        "03_You_and_I",
+        "14_strawberry_moon",
+        "11_Heart",
+        "16_Twenty-three",
+        "19_Lilac",
+        "01_My_sea"
+      ]
+    },
+    {
+      "id": "high-fanchant",
+      "name": "重點應援必練",
+      "badge": "必練",
+      "description": "節奏口號密集、入場前最值得優先溫習嘅重點應援歌"
+    },
+    {
+      "id": "sing-along",
+      "name": "大合唱／安可精選",
+      "badge": "合唱",
+      "description": "全場燈海大合唱及安可常客曲目"
+    }
+  ],
+  "songs": [
+    {
+      "id": "00_Through_the_night_cantonese_ver",
+      "aliases": [],
+      "order": 0,
+      "file": "songs/00_Through_the_night_cantonese_ver.md",
+      "title": "長夜 (Through The Night - 廣東話版)",
+      "title_kr": "밤편지 (광동어 버전)",
+      "title_en": "Through The Night (Cantonese Ver.)",
+      "title_zh": "長夜（夜信 廣東話版）",
+      "youtube": "https://youtu.be/QBI_NWFTdBE",
+      "youtube_id": "QBI_NWFTdBE",
+      "start": 0,
+      "difficulty": "合唱",
+      "setlists": [
+        "hereh-hk",
+        "sing-along"
+      ],
+      "note": "香港場特別獻唱廣東話版，附上粵語拼音方便全場溫柔大合唱。",
+      "layers": {
+        "cantonese": false,
+        "roman": true,
+        "chant": false
+      },
+      "timestamps": []
+    },
+    {
+      "id": "01_My_sea",
+      "aliases": [],
+      "order": 1,
+      "file": "songs/01_My_sea.md",
+      "title": "아이와 나의 바다 (My sea)",
+      "title_kr": "아이와 나의 바다",
+      "title_en": "My sea",
+      "title_zh": "孩子與我的大海",
+      "youtube": "https://youtu.be/EWg8_eqb_NA",
+      "youtube_id": "EWg8_eqb_NA",
+      "start": 0,
+      "difficulty": "合唱",
+      "setlists": [
+        "hereh-hk",
+        "sing-along"
+      ],
+      "note": "同時提供廣東話空耳及韓文羅馬拼音，可按個人習慣自由切換顯示。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": false
+      },
+      "timestamps": []
+    },
+    {
+      "id": "02_holssi",
+      "aliases": [],
+      "order": 2,
+      "file": "songs/02_holssi.md",
+      "title": "홀씨 (Holssi)",
+      "title_kr": "홀씨",
+      "title_en": "Holssi",
+      "title_zh": "孢子",
+      "youtube": "https://youtu.be/mFbILexYSQg",
+      "youtube_id": "mFbILexYSQg",
+      "start": 0,
+      "difficulty": "重點應援",
+      "setlists": [
+        "hereh-hk",
+        "high-fanchant"
+      ],
+      "note": "開場氣氛必練！注意句尾括號回音應援（위로、싫어、휘이）及結尾歡呼。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": []
+    },
+    {
+      "id": "03_You_and_I",
+      "aliases": [
+        "03_You&I"
+      ],
+      "order": 3,
+      "file": "songs/03_You_and_I.md",
+      "title": "너랑 나 (You & I)",
+      "title_kr": "너랑 나",
+      "title_en": "You & I",
+      "title_zh": "你和我",
+      "youtube": "https://youtu.be/bKowlY7ZkPs",
+      "youtube_id": "bKowlY7ZkPs",
+      "start": 12,
+      "difficulty": "重點應援",
+      "setlists": [
+        "hereh-hk",
+        "high-fanchant"
+      ],
+      "note": "經典必練應援曲！留意前奏 00:28 節奏口號、불(아!)러(이!)줘(유!) 及間奏連喊 IU。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": [
+        "00:28",
+        "00:44",
+        "01:31",
+        "01:38",
+        "02:11",
+        "02:47",
+        "03:58"
+      ]
+    },
+    {
+      "id": "04_BBIBBI",
+      "aliases": [],
+      "order": 4,
+      "file": "songs/04_BBIBBI.md",
+      "title": "삐삐 (BBIBBI)",
+      "title_kr": "삐삐",
+      "title_en": "BBIBBI",
+      "title_zh": "BBIBBI",
+      "youtube": "https://youtu.be/nM0xDI5R50E",
+      "youtube_id": "nM0xDI5R50E",
+      "start": 0,
+      "difficulty": "重點應援",
+      "setlists": [
+        "hereh-hk",
+        "high-fanchant"
+      ],
+      "note": "副歌 Yellow C A R D (beep beep!)、ma ma ma mine、la la la line 節奏感極強！",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": []
+    },
+    {
+      "id": "05_celebrity",
+      "aliases": [],
+      "order": 5,
+      "file": "songs/05_celebrity.md",
+      "title": "Celebrity",
+      "title_kr": "셀러브리티",
+      "title_en": "Celebrity",
+      "title_zh": "Celebrity",
+      "youtube": "https://youtu.be/0-q1KafFCLU",
+      "youtube_id": "0-q1KafFCLU",
+      "start": 0,
+      "difficulty": "中度應援",
+      "setlists": [
+        "hereh-hk",
+        "high-fanchant"
+      ],
+      "note": "重點跟唱 You are my celebrity 及句尾和應詞。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": []
+    },
+    {
+      "id": "06_blueming",
+      "aliases": [],
+      "order": 6,
+      "file": "songs/06_blueming.md",
+      "title": "블루밍 (Blueming)",
+      "title_kr": "블루밍",
+      "title_en": "Blueming",
+      "title_zh": "Blueming",
+      "youtube": "https://youtu.be/REcKDqT4uhQ",
+      "youtube_id": "REcKDqT4uhQ",
+      "start": 88,
+      "difficulty": "重點應援",
+      "setlists": [
+        "hereh-hk",
+        "high-fanchant"
+      ],
+      "note": "必練 01:33「지.은.이.아.이.유.의.블.루.밍」口號及副歌 I feel bloom 大聲接唱！",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": [
+        "01:33"
+      ]
+    },
+    {
+      "id": "07_eight",
+      "aliases": [],
+      "order": 7,
+      "file": "songs/07_eight.md",
+      "title": "에잇 (eight)",
+      "title_kr": "에잇",
+      "title_en": "eight",
+      "title_zh": "eight",
+      "youtube": "https://youtu.be/Cxzzg7L3Xgc",
+      "youtube_id": "Cxzzg7L3Xgc",
+      "start": 88,
+      "difficulty": "輕度應援",
+      "setlists": [
+        "hereh-hk",
+        "sing-along"
+      ],
+      "note": "副歌高潮齊聲高呼 Forever young！",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": []
+    },
+    {
+      "id": "08_Holdmyhand",
+      "aliases": [],
+      "order": 8,
+      "file": "songs/08_Holdmyhand.md",
+      "title": "내 손을 잡아 (Hold My Hand)",
+      "title_kr": "내 손을 잡아",
+      "title_en": "Hold My Hand",
+      "title_zh": "緊握我的手",
+      "youtube": "https://youtu.be/3iM_06QeZi8",
+      "youtube_id": "3iM_06QeZi8",
+      "start": 0,
+      "difficulty": "重點應援",
+      "setlists": [
+        "hereh-hk",
+        "high-fanchant"
+      ],
+      "note": "演唱會氣氛巔峰曲！副歌「지금 내 손을 잡아」全場一齊大聲合唱。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": []
+    },
+    {
+      "id": "09_I_stan_U",
+      "aliases": [],
+      "order": 9,
+      "file": "songs/09_I_stan_U.md",
+      "title": "관객이 될게 (I stan U)",
+      "title_kr": "관객이 될게",
+      "title_en": "I stan U",
+      "title_zh": "成為你的觀眾",
+      "youtube": "https://youtu.be/6ElB5I2r-U8",
+      "youtube_id": "6ElB5I2r-U8",
+      "start": 13,
+      "difficulty": "重點應援",
+      "setlists": [
+        "hereh-hk",
+        "high-fanchant"
+      ],
+      "note": "HEREH 巡演代表應援曲！留意「아이유의! 관객이 될게」及「영원히! 유애나!」。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": [
+        "00:47",
+        "01:16",
+        "01:15",
+        "03:10"
+      ]
+    },
+    {
+      "id": "10_Havana",
+      "aliases": [],
+      "order": 10,
+      "file": "songs/10_Havana.md",
+      "title": "Havana",
+      "title_kr": "하바나",
+      "title_en": "Havana",
+      "title_zh": "Havana",
+      "youtube": "https://youtu.be/3mk-DIcvVGU",
+      "youtube_id": "3mk-DIcvVGU",
+      "start": 22,
+      "difficulty": "輕度應援",
+      "setlists": [
+        "hereh-hk",
+        "sing-along"
+      ],
+      "note": "輕快節奏中齊聲應援 Havana！",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": []
+    },
+    {
+      "id": "11_Heart",
+      "aliases": [],
+      "order": 11,
+      "file": "songs/11_Heart.md",
+      "title": "마음 (Heart)",
+      "title_kr": "마음",
+      "title_en": "Heart",
+      "title_zh": "心",
+      "youtube": "https://youtu.be/Xco5vbBmF5c",
+      "youtube_id": "Xco5vbBmF5c",
+      "start": 274,
+      "difficulty": "合唱",
+      "setlists": [
+        "hereh-hk",
+        "sing-along"
+      ],
+      "note": "安可經典大合唱曲，開頭兩句「툭 웃음이 터지면, 그건 너」全場清唱。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": []
+    },
+    {
+      "id": "12_Meaning_of_You",
+      "aliases": [],
+      "order": 12,
+      "file": "songs/12_Meaning_of_You.md",
+      "title": "너의 의미 (Meaning of You)",
+      "title_kr": "너의 의미",
+      "title_en": "Meaning of You",
+      "title_zh": "你的意義",
+      "youtube": "https://youtu.be/mcnFWBLrdCs",
+      "youtube_id": "mcnFWBLrdCs",
+      "start": 0,
+      "difficulty": "合唱",
+      "setlists": [
+        "hereh-hk",
+        "sing-along"
+      ],
+      "note": "IU 與 Uaena 男女對唱經典曲，標記應援部分由粉絲溫柔接唱。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": []
+    },
+    {
+      "id": "13_Through_the_Night",
+      "aliases": [],
+      "order": 13,
+      "file": "songs/13_Through_the_Night.md",
+      "title": "밤편지 (Through the Night)",
+      "title_kr": "밤편지",
+      "title_en": "Through the Night",
+      "title_zh": "夜信",
+      "youtube": "https://youtu.be/DFzPmaNb7fk",
+      "youtube_id": "DFzPmaNb7fk",
+      "start": 0,
+      "difficulty": "合唱",
+      "setlists": [
+        "hereh-hk",
+        "sing-along"
+      ],
+      "note": "韓文原版《夜信》全曲廣東話空耳，適合安可及靜謐燈海大合唱。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": false
+      },
+      "timestamps": []
+    },
+    {
+      "id": "14_strawberry_moon",
+      "aliases": [],
+      "order": 14,
+      "file": "songs/14_strawberry_moon.md",
+      "title": "strawberry moon",
+      "title_kr": "스트로베리 문",
+      "title_en": "strawberry moon",
+      "title_zh": "strawberry moon",
+      "youtube": "https://youtu.be/-t-EIBKd90c",
+      "youtube_id": "-t-EIBKd90c",
+      "start": 0,
+      "difficulty": "中度應援",
+      "setlists": [
+        "hereh-hk",
+        "sing-along"
+      ],
+      "note": "副歌「푸르른 우리 위로 / 커다란 strawberry moon 한 스쿱」一齊浪漫合唱。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": []
+    },
+    {
+      "id": "15_shopper",
+      "aliases": [],
+      "order": 15,
+      "file": "songs/15_shopper.md",
+      "title": "Shopper",
+      "title_kr": "쇼퍼",
+      "title_en": "Shopper",
+      "title_zh": "Shopper",
+      "youtube": "https://youtu.be/9WKzt9QEmD4",
+      "youtube_id": "9WKzt9QEmD4",
+      "start": 0,
+      "difficulty": "重點應援",
+      "setlists": [
+        "hereh-hk",
+        "high-fanchant"
+      ],
+      "note": "大量英文和應句及副歌 Let's go haul / (아이유!) / (우리가 가질게 아!이!유!)。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": [
+        "01:10"
+      ]
+    },
+    {
+      "id": "16_Twenty-three",
+      "aliases": [],
+      "order": 16,
+      "file": "songs/16_Twenty-three.md",
+      "title": "스물셋 (Twenty-three)",
+      "title_kr": "스물셋",
+      "title_en": "Twenty-three",
+      "title_zh": "二十三",
+      "youtube": "https://youtu.be/aZGaSrI0RoY",
+      "youtube_id": "aZGaSrI0RoY",
+      "start": 0,
+      "difficulty": "重點應援",
+      "setlists": [
+        "hereh-hk",
+        "high-fanchant"
+      ],
+      "note": "開場 00:02 喊 아이유、Question 及「지금 이대로 여왕(女王) 할래요」改詞應援！",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": [
+        "00:02",
+        "01:57"
+      ]
+    },
+    {
+      "id": "17_Ah_puh",
+      "aliases": [],
+      "order": 17,
+      "file": "songs/17_Ah_puh.md",
+      "title": "어푸 (Ah puh)",
+      "title_kr": "어푸",
+      "title_en": "Ah puh",
+      "title_zh": "Ah puh",
+      "youtube": "https://youtu.be/7n9D8ZeOQv0",
+      "youtube_id": "7n9D8ZeOQv0",
+      "start": 0,
+      "difficulty": "中度應援",
+      "setlists": [
+        "hereh-hk",
+        "sing-along"
+      ],
+      "note": "波浪呼吸節奏應援「어어어 푸푸푸 또 / 허허허 우우우적」！",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": []
+    },
+    {
+      "id": "18_JamJam",
+      "aliases": [],
+      "order": 18,
+      "file": "songs/18_JamJam.md",
+      "title": "잼잼 (Jam Jam)",
+      "title_kr": "잼잼",
+      "title_en": "Jam Jam",
+      "title_zh": "Jam Jam",
+      "youtube": "https://youtu.be/KWjDSRdIFgc",
+      "youtube_id": "KWjDSRdIFgc",
+      "start": 0,
+      "difficulty": "輕度應援",
+      "setlists": [
+        "hereh-hk",
+        "sing-along"
+      ],
+      "note": "迷人節奏曲目，留意後段「(사랑 사랑 사랑)」應援位。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": []
+    },
+    {
+      "id": "19_Lilac",
+      "aliases": [],
+      "order": 19,
+      "file": "songs/19_Lilac.md",
+      "title": "라일락 (Lilac)",
+      "title_kr": "라일락",
+      "title_en": "Lilac",
+      "title_zh": "丁香花",
+      "youtube": "https://youtu.be/LqfimuFAFJ8",
+      "youtube_id": "LqfimuFAFJ8",
+      "start": 0,
+      "difficulty": "重點應援",
+      "setlists": [
+        "hereh-hk",
+        "high-fanchant"
+      ],
+      "note": "超經典應援！包含改詞應援、舞台左／右邊 Uaena 分區接唱及「내 청춘은 아이유!」。",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": true
+      },
+      "timestamps": [
+        "00:07"
+      ]
+    }
+  ]
+}

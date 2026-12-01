@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-HK" data-theme="night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>歌詞及應援編輯器｜OurUhk</title>
+  <link rel="icon" type="image/x-icon" href="assets/img/ouruhk.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+HK:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/editor.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner" style="max-width: 1180px;">
+      <a href="./" class="brand-link">
+        <img src="assets/img/ouruhk_logo_1.png" alt="OurUhk" class="brand-logo">
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="nav-text-btn" data-preview-theme="concert">純黑</button>
+        <button type="button" class="nav-text-btn is-active" data-preview-theme="night">深色</button>
+        <button type="button" class="nav-text-btn" data-preview-theme="day">淺色</button>
+        <a href="./" class="nav-text-btn">← 返回前台</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="studio-shell">
+    <section class="studio-top">
+      <div>
+        <h1 style="margin:0; font-size:1.25rem; font-weight:700;">歌詞與應援編輯器</h1>
+        <p style="margin:4px 0 0; font-size:0.84rem; color:var(--ink-secondary);">
+          只貼韓文歌詞亦可一鍵自動產生羅馬拼音（唔一定要寫廣東話空耳），完成後匯出檔案放上 GitHub。
+        </p>
+      </div>
+
+      <div class="studio-top-controls">
+        <select id="select-existing-song" class="studio-select" aria-label="載入現有歌曲">
+          <option value="">載入現有歌曲…</option>
+        </select>
+        <button type="button" class="btn-outline" id="btn-new-song">＋ 新增歌曲</button>
+      </div>
+    </section>
+
+    <div class="studio-tabs" role="tablist">
+      <button type="button" class="setlist-tab is-active" data-studio-tab="song">歌詞編輯</button>
+      <button type="button" class="setlist-tab" data-studio-tab="setlists">歌單順序管理</button>
+      <button type="button" class="setlist-tab" data-studio-tab="guide">語法與 GitHub 說明</button>
+    </div>
+
+    <!-- TAB 1: SONG EDITOR -->
+    <section id="studio-panel-song">
+      <div class="studio-grid">
+        <div>
+          <div class="studio-section">
+            <h2 class="studio-section-title">基本資料</h2>
+            <div class="form-grid">
+              <label class="form-field">
+                <span class="form-label">檔案 ID（songs/ID.md）</span>
+                <input type="text" id="meta-id" class="studio-input" placeholder="20_Love_wins_all">
+              </label>
+
+              <label class="form-field">
+                <span class="form-label">目錄編號</span>
+                <input type="number" id="meta-order" class="studio-input" value="20" min="0">
+              </label>
+
+              <label class="form-field is-full">
+                <span class="form-label">顯示歌名</span>
+                <input type="text" id="meta-title" class="studio-input" placeholder="Love wins all">
+              </label>
+
+              <label class="form-field">
+                <span class="form-label">韓文歌名（供搜尋）</span>
+                <input type="text" id="meta-title-kr" class="studio-input" placeholder="러브 윈즈 올">
+              </label>
+
+              <label class="form-field">
+                <span class="form-label">中文譯名（供搜尋，選填）</span>
+                <input type="text" id="meta-title-zh" class="studio-input">
+              </label>
+
+              <label class="form-field">
+                <span class="form-label">YouTube 網址</span>
+                <input type="url" id="meta-youtube" class="studio-input" placeholder="https://youtu.be/...">
+              </label>
+
+              <label class="form-field">
+                <span class="form-label">起始秒數（選填）</span>
+                <input type="number" id="meta-start" class="studio-input" value="0" min="0">
+              </label>
+
+              <label class="form-field">
+                <span class="form-label">應援程度</span>
+                <select id="meta-difficulty" class="studio-select">
+                  <option value="重點應援">重點應援</option>
+                  <option value="中度應援">中度應援</option>
+                  <option value="輕度應援">輕度應援</option>
+                  <option value="合唱">合唱</option>
+                </select>
+              </label>
+
+              <div class="form-field">
+                <span class="form-label">歌單分類</span>
+                <div class="checkbox-row" id="meta-setlists-group"></div>
+              </div>
+
+              <label class="form-field is-full">
+                <span class="form-label">簡短應援備註（選填）</span>
+                <input type="text" id="meta-note" class="studio-input" placeholder="顯示於歌名下方嘅簡短提醒">
+              </label>
+            </div>
+          </div>
+
+          <div class="studio-section">
+            <div class="studio-section-title">
+              <span>歌詞內容</span>
+              <div style="display:flex; gap:8px;">
+                <button type="button" class="tool-btn" id="btn-auto-romanize" title="根據韓文原詞自動補上 ~ 羅馬拼音行">自動補上韓文羅馬拼音</button>
+                <button type="button" class="tool-btn" id="btn-toggle-interleave">多欄對齊貼上</button>
+              </div>
+            </div>
+
+            <div class="interleave-box" id="interleave-box" hidden>
+              <p style="margin:0; font-size:0.82rem; color:var(--ink-secondary);">
+                將原文歌詞、廣東話空耳（可留空）或羅馬拼音（可留空）分別貼入下方，按一下自動逐句合併：
+              </p>
+              <div class="interleave-cols">
+                <div>
+                  <label class="form-label" for="col-orig">原文歌詞（必填）</label>
+                  <textarea id="col-orig" class="studio-textarea"></textarea>
+                </div>
+                <div>
+                  <label class="form-label" for="col-cant">廣東話空耳（選填）</label>
+                  <textarea id="col-cant" class="studio-textarea"></textarea>
+                </div>
+                <div>
+                  <label class="form-label" for="col-roman">羅馬／粵語拼音（選填）</label>
+                  <textarea id="col-roman" class="studio-textarea"></textarea>
+                </div>
+              </div>
+              <div style="display:flex; gap:8px; justify-content:flex-end;">
+                <button type="button" class="btn-outline" id="btn-append-interleave">附加至底部</button>
+                <button type="button" class="btn-solid" id="btn-replace-interleave">對齊並填入</button>
+              </div>
+            </div>
+
+            <div class="editor-toolbar">
+              <button type="button" class="tool-btn is-chant" id="tool-wrap-chant" title="快捷鍵 Ctrl/Cmd + E">{ } 標記應援</button>
+              <button type="button" class="tool-btn" id="tool-insert-cheer">{(歡呼)}</button>
+              <button type="button" class="tool-btn" id="tool-wrap-cue">{!舞台提示}</button>
+              <button type="button" class="tool-btn" id="tool-wrap-strike">~~改詞刪除線~~</button>
+              <button type="button" class="tool-btn" id="tool-insert-ts">[00:30] 時間</button>
+              <button type="button" class="tool-btn" id="tool-prefix-cant">&gt; 粵語空耳行</button>
+              <button type="button" class="tool-btn" id="tool-prefix-roman">~ 羅馬拼音行</button>
+              <button type="button" class="tool-btn" id="tool-insert-divider">=== 分段</button>
+            </div>
+
+            <textarea id="editor-body" class="lyric-editor-textarea" spellcheck="false"></textarea>
+          </div>
+
+          <div>
+            <h2 class="studio-section-title" style="margin-bottom:6px;">匯出檔案（放上 GitHub）</h2>
+            <p style="margin:0; font-size:0.82rem; color:var(--ink-secondary);">
+              只改現有歌詞：覆蓋 <code>songs/<span id="export-filename-preview">song</span>.md</code> 即可。<br>
+              新增歌曲或改歌名：請同時更新 <code>songs/index.json</code>。
+            </p>
+            <div class="export-grid">
+              <button type="button" class="btn-solid" id="btn-download-md">下載 .md 檔案</button>
+              <button type="button" class="btn-outline" id="btn-copy-md">複製 .md 內容</button>
+              <button type="button" class="btn-solid" id="btn-download-index">下載最新 index.json</button>
+              <button type="button" class="btn-outline" id="btn-copy-index">複製 index.json</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Preview Column -->
+        <aside class="preview-pane">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:10px;">
+            <span style="font-size:0.8rem; color:var(--ink-muted);">預覽效果</span>
+            <span id="preview-stats" style="font-size:0.76rem; color:var(--ink-muted);"></span>
+          </div>
+
+          <header class="song-header">
+            <h2 class="song-title" id="preview-title" style="font-size:1.35rem;">歌曲標題</h2>
+            <p class="song-note" id="preview-note" hidden></p>
+          </header>
+
+          <div class="phonetic-bar" style="margin-bottom:18px;">
+            <div class="phonetic-modes">
+              <button type="button" class="mode-tab is-active" data-prev-pmode="cantonese">廣東話空耳</button>
+              <button type="button" class="mode-tab" data-prev-pmode="roman">羅馬拼音</button>
+              <button type="button" class="mode-tab" data-prev-pmode="both">雙語並排</button>
+              <button type="button" class="mode-tab" data-prev-pmode="none">純原詞</button>
+            </div>
+          </div>
+
+          <div id="preview-lyrics" class="lyrics-sheet" data-phonetic="cantonese"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: SETLIST ORDER MANAGER -->
+    <section id="studio-panel-setlists" hidden>
+      <div class="studio-section" style="border-bottom:0;">
+        <div class="studio-section-title">
+          <span>歌單演出順序管理</span>
+          <button type="button" class="btn-outline" id="btn-create-setlist">＋ 新增場次歌單</button>
+        </div>
+
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap; margin-bottom:14px;">
+          <label class="form-label" for="select-manage-setlist">選擇歌單：</label>
+          <select id="select-manage-setlist" class="studio-select"></select>
+        </div>
+
+        <div class="form-grid" style="margin-bottom:14px;">
+          <label class="form-field">
+            <span class="form-label">歌單名稱</span>
+            <input type="text" id="sl-edit-name" class="studio-input">
+          </label>
+          <label class="form-field">
+            <span class="form-label">說明</span>
+            <input type="text" id="sl-edit-desc" class="studio-input">
+          </label>
+        </div>
+
+        <div class="order-list" id="setlist-order-list"></div>
+
+        <div class="export-grid" style="margin-top:20px;">
+          <button type="button" class="btn-solid" id="btn-save-setlist-json">下載最新 index.json</button>
+          <button type="button" class="btn-outline" id="btn-copy-setlist-json">複製 index.json</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: SYNTAX GUIDE -->
+    <section id="studio-panel-guide" hidden>
+      <table class="syntax-table">
+        <thead>
+          <tr>
+            <th>寫法</th>
+            <th>用途說明</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>아이와 나의 바다</code></td>
+            <td>普通行（無符號）：韓文、廣東話或英文原詞。即使唔寫空耳，系統亦支援自動配搭韓文羅馬拼音。</td>
+          </tr>
+          <tr>
+            <td><code>&gt; 阿姨哇 那欸 趴達</code></td>
+            <td>行首加 <code>&gt; </code>：廣東話空耳（選填，並非必須）。</td>
+          </tr>
+          <tr>
+            <td><code>~ aiwa naui bada</code></td>
+            <td>行首加 <code>~ </code>：羅馬拼音或粵語拼音（可按「自動補上韓文羅馬拼音」一鍵產生，亦可手動微調）。</td>
+          </tr>
+          <tr>
+            <td><code>{應援口號}</code></td>
+            <td>大括號包住：應援紅字重點。</td>
+          </tr>
+          <tr>
+            <td><code>~~原詞~~</code></td>
+            <td>雙波浪號：改詞應援刪除線（提示粉絲原詞唔唱）。</td>
+          </tr>
+          <tr>
+            <td><code>[00:28]</code></td>
+            <td>時間標記：點擊自動展開並跳轉練習影片至該秒數。</td>
+          </tr>
+          <tr>
+            <td><code>===</code></td>
+            <td>獨立一行：主歌與副歌之間嘅段落留白。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <div class="toast" id="studio-toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/romanize-kr.js"></script>
+  <script src="assets/js/parser.js"></script>
+  <script src="assets/js/editor.js"></script>
+</body>
+</html>

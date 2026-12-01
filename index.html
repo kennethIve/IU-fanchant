@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-HK" data-theme="night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OurUhk • 我們IU香港後援會｜IU 應援及歌詞指南</title>
+  <meta name="description" content="OurUhk 我們IU香港後援會整理之 IU 演唱會應援口號、廣東話空耳及韓文羅馬拼音指南。">
+  <meta name="theme-color" content="#111113" id="meta-theme-color">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OurUhk • 我們IU香港後援會｜IU 應援及歌詞指南">
+  <meta property="og:description" content="IU 演唱會應援口號，自由切換廣東話空耳或韓文羅馬拼音，支援暗場館純黑閱讀及離線瀏覽。">
+  <meta property="og:image" content="assets/img/ouruhk_logo.png">
+
+  <link rel="icon" type="image/x-icon" href="assets/img/ouruhk.ico">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+HK:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="dimmable-shell" id="dimmable-shell">
+    <!-- Minimalist Masthead -->
+    <header class="site-header" role="banner">
+      <div class="header-inner">
+        <a href="./" class="brand-link" id="header-home-link" aria-label="OurUhk 應援首頁">
+          <img src="assets/img/ouruhk_logo_1.png" alt="OurUhk" class="brand-logo">
+        </a>
+
+        <nav class="header-actions" aria-label="閱讀工具">
+          <button type="button" class="nav-text-btn" id="btn-quick-concert" aria-pressed="false" title="切換演唱會純黑低光及防鎖屏模式">
+            <span id="quick-concert-label">純黑模式</span>
+          </button>
+          <button type="button" class="nav-text-btn" id="btn-open-settings" aria-expanded="false" aria-controls="global-settings-panel">
+            <span>字體／外觀</span>
+          </button>
+          <button type="button" class="nav-text-btn" id="btn-open-drawer" aria-label="打開歌單目錄">
+            <span>歌單</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="app-main" id="app-main">
+      <!-- Quiet Collapsible Display Settings -->
+      <section class="settings-panel" id="global-settings-panel" hidden aria-label="閱讀設定">
+        <div class="setting-row">
+          <span class="setting-label">背景主題</span>
+          <div class="inline-options" role="group" aria-label="背景主題">
+            <button type="button" class="opt-btn" data-set-theme="concert">純黑（演唱會）</button>
+            <button type="button" class="opt-btn is-active" data-set-theme="night">深色</button>
+            <button type="button" class="opt-btn" data-set-theme="day">淺色紙本</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <span class="setting-label">字體大小</span>
+          <div class="step-group">
+            <button type="button" class="step-btn" id="btn-font-dec" aria-label="縮小字體">A−</button>
+            <span id="font-scale-display" style="font-family:var(--font-mono); font-size:0.8rem; min-width:42px; text-align:center;">100%</span>
+            <button type="button" class="step-btn" id="btn-font-inc" aria-label="放大字體">A+</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <span class="setting-label" id="dimmer-value-text">螢幕低光調暗（100%）</span>
+          <input type="range" class="range-slider" id="input-dimmer" min="45" max="100" step="5" value="100" aria-label="螢幕亮度">
+        </div>
+
+        <div class="setting-row">
+          <span class="setting-label">輔助選項</span>
+          <div class="inline-options">
+            <button type="button" class="opt-btn" id="btn-toggle-chant-focus">只突顯應援句</button>
+            <button type="button" class="opt-btn" id="btn-toggle-wakelock">螢幕常亮防鎖屏</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 1: TRACKLIST HOME ==================== -->
+      <section id="view-home" aria-labelledby="home-heading">
+        <header class="home-header">
+          <h1 class="home-title" id="home-heading">歌曲應援目錄</h1>
+          <p class="home-sub">我們IU香港後援會 · 支援切換廣東話空耳或韓文羅馬拼音</p>
+        </header>
+
+        <div class="search-wrap">
+          <input type="search" id="catalog-search-input" class="search-input" placeholder="搜尋韓文、英文或中文歌名…" autocomplete="off">
+          <button type="button" class="search-clear" id="btn-clear-search" hidden aria-label="清除搜尋">✕</button>
+        </div>
+
+        <div class="setlist-tabs" id="setlist-tabs" role="tablist" aria-label="歌單分類"></div>
+
+        <div class="tracklist" id="catalog-song-list" role="list"></div>
+      </section>
+
+      <!-- ==================== VIEW 2: SHEET LYRIC READER ==================== -->
+      <article id="view-reader" hidden aria-labelledby="reader-song-title">
+        <div class="reader-nav">
+          <button type="button" class="back-link" id="btn-reader-back">
+            <span>← 返回歌單</span>
+          </button>
+
+          <div class="reader-actions">
+            <button type="button" class="nav-text-btn" id="btn-toggle-video">▶ 練習影片</button>
+            <button type="button" class="nav-text-btn" id="btn-reader-bookmark" title="加入必練收藏">
+              <span id="reader-bookmark-label">☆ 收藏</span>
+            </button>
+            <button type="button" class="nav-text-btn" id="btn-share-song">分享</button>
+          </div>
+        </div>
+
+        <header class="song-header">
+          <h1 class="song-title" id="reader-song-title">載入中…</h1>
+          <p class="song-note" id="reader-song-note" hidden></p>
+        </header>
+
+        <!-- Collapsible YouTube Video -->
+        <section class="video-wrap" id="video-section" hidden aria-label="練習影片">
+          <div class="video-meta-bar">
+            <span>練習影片</span>
+            <div class="video-meta-links">
+              <button type="button" class="opt-btn" id="btn-pin-video">滾動置頂</button>
+              <a href="#" target="_blank" rel="noopener" class="nav-text-btn" id="link-external-yt" style="font-size:0.78rem;">YouTube 開啟 ↗</a>
+              <button type="button" class="nav-text-btn" id="btn-hide-video" style="font-size:0.78rem;">收起</button>
+            </div>
+          </div>
+          <div class="video-aspect">
+            <div id="yt-player-host"></div>
+          </div>
+          <div class="ts-jump-row" id="timestamp-strip" hidden></div>
+        </section>
+
+        <!-- Clean Single-Line Phonetic Switcher & Inline Key -->
+        <div class="phonetic-bar" role="toolbar" aria-label="拼音顯示方式">
+          <div class="phonetic-modes" id="phonetic-mode-group">
+            <button type="button" class="mode-tab is-active" data-phonetic-mode="cantonese" id="pmode-cantonese">廣東話空耳</button>
+            <button type="button" class="mode-tab" data-phonetic-mode="roman" id="pmode-roman">羅馬拼音</button>
+            <button type="button" class="mode-tab" data-phonetic-mode="both" id="pmode-both">雙語並排</button>
+            <button type="button" class="mode-tab" data-phonetic-mode="none" id="pmode-none">純原詞</button>
+          </div>
+
+          <div class="legend-inline">
+            <span><span class="legend-chant-word">紅字</span>＝應援</span>
+          </div>
+        </div>
+
+        <!-- Pure Typography Lyrics Sheet -->
+        <div class="lyrics-sheet" id="lyrics-container" data-phonetic="cantonese"></div>
+
+        <!-- Clean Bottom Prev / Next Track Links -->
+        <nav class="song-pager" id="song-pager" aria-label="上下首切換"></nav>
+
+        <div class="reader-bottom-tools">
+          <button type="button" class="nav-text-btn" id="btn-autoscroll">自動滾動歌詞</button>
+          <span>·</span>
+          <button type="button" class="nav-text-btn" id="btn-scroll-top">↑ 回到頂部</button>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© OurUhk • 我們IU香港後援會</span>
+        <div class="social-links">
+          <a href="https://instagram.com/OurUhk" target="_blank" rel="noopener" class="social-link">Instagram</a>
+          <a href="https://www.facebook.com/OurUhk" target="_blank" rel="noopener" class="social-link">Facebook</a>
+          <a href="https://www.twitter.com/OurUhk" target="_blank" rel="noopener" class="social-link">Twitter</a>
+          <a href="https://youtube.com/@OurUhk0516" target="_blank" rel="noopener" class="social-link">YouTube</a>
+          <a href="editor.html" class="social-link">歌詞編輯器</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Clean Slide-over Tracklist Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="setlist-drawer" id="setlist-drawer" aria-label="歌單目錄" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title">歌單目錄</h2>
+      <button type="button" class="nav-text-btn" id="btn-close-drawer" aria-label="關閉">✕</button>
+    </div>
+    <div class="drawer-search-box">
+      <input type="search" id="drawer-search-input" class="search-input" style="height:34px; font-size:0.86rem;" placeholder="篩選歌名…">
+    </div>
+    <div class="drawer-body" id="drawer-song-list"></div>
+  </aside>
+
+  <div class="toast" id="toast-msg" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/romanize-kr.js"></script>
+  <script src="assets/js/parser.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

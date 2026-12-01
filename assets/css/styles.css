@@ -1,0 +1,939 @@
+/* ==========================================================================
+   OurUhk • 我們IU香港後援會 — Editorial Songbook Stylesheet
+   Minimalist, typography-first concert & practice lyric sheet (Zero SaaS clutter)
+   ========================================================================== */
+
+:root {
+  --font-ui: 'Noto Sans HK', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-kr: 'Noto Sans KR', 'Noto Sans HK', sans-serif;
+  --font-hk: 'Noto Sans HK', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-roman: -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --lyric-scale: 1;
+  --screen-dimmer: 1;
+  --measure: 660px;
+  --header-h: 52px;
+}
+
+/* --------------------------------------------------------------------------
+   Theme: Dark (Default — Warm Vinyl Charcoal)
+   -------------------------------------------------------------------------- */
+:root,
+[data-theme="night"] {
+  --bg: #111113;
+  --bg-elevated: #18181c;
+  --bg-subtle: #1d1d22;
+  --bg-header: rgba(17, 17, 19, 0.9);
+
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.18);
+
+  --ink: #efede8;
+  --ink-secondary: #9d9990;
+  --ink-muted: #66635c;
+
+  --chant: #ff5c6c;
+  --cue: #d4b46a;
+  --strike: #5c5953;
+  --accent: #efede8;
+
+  --logo-filter: none;
+}
+
+/* --------------------------------------------------------------------------
+   Theme: Concert OLED Pure Black (True #000000, Zero Glare)
+   -------------------------------------------------------------------------- */
+[data-theme="concert"] {
+  --bg: #000000;
+  --bg-elevated: #0a0a0c;
+  --bg-subtle: #121215;
+  --bg-header: rgba(0, 0, 0, 0.95);
+
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.2);
+
+  --ink: #dfddd6;
+  --ink-secondary: #8e8a80;
+  --ink-muted: #58554f;
+
+  --chant: #f25767;
+  --cue: #c9ab63;
+  --strike: #4d4a45;
+  --accent: #dfddd6;
+
+  --logo-filter: opacity(0.86);
+}
+
+/* --------------------------------------------------------------------------
+   Theme: Daylight Paper (Warm Uncoated Songbook Paper)
+   -------------------------------------------------------------------------- */
+[data-theme="day"] {
+  --bg: #f7f5f0;
+  --bg-elevated: #efece4;
+  --bg-subtle: #e6e2d8;
+  --bg-header: rgba(247, 245, 240, 0.92);
+
+  --line: rgba(24, 24, 26, 0.09);
+  --line-strong: rgba(24, 24, 26, 0.22);
+
+  --ink: #18181a;
+  --ink-secondary: #666259;
+  --ink-muted: #948f84;
+
+  --chant: #cc293b;
+  --cue: #8c6b1f;
+  --strike: #a8a399;
+  --accent: #18181a;
+
+  --logo-filter: invert(0.9) contrast(1.15);
+}
+
+/* ==========================================================================
+   Base & Reset
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: var(--font-ui);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.dimmable-shell {
+  opacity: var(--screen-dimmer);
+  transition: opacity 120ms ease;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  touch-action: manipulation;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 1px solid var(--ink-secondary);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Slim Masthead Header
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  height: var(--header-h);
+  background: var(--bg-header);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  max-width: var(--measure);
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-logo {
+  height: 22px;
+  width: auto;
+  filter: var(--logo-filter);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nav-text-btn {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  padding: 6px 2px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: color 140ms ease;
+}
+
+.nav-text-btn:hover,
+.nav-text-btn.is-active,
+.nav-text-btn[aria-pressed="true"] {
+  color: var(--ink);
+}
+
+.nav-text-btn[aria-pressed="true"] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+/* ==========================================================================
+   Main Content Container
+   ========================================================================== */
+.app-main {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 24px 20px 72px;
+}
+
+/* Compact Display Settings Dropdown / Sheet */
+.settings-panel {
+  margin-bottom: 22px;
+  padding: 14px 0 18px;
+  border-bottom: 1px solid var(--line-strong);
+  display: grid;
+  gap: 14px;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.86rem;
+}
+
+.setting-label {
+  color: var(--ink-secondary);
+}
+
+.inline-options {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.opt-btn {
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  padding: 3px 0;
+  border-bottom: 1.5px solid transparent;
+}
+
+.opt-btn:hover {
+  color: var(--ink-secondary);
+}
+
+.opt-btn.is-active {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: var(--ink);
+}
+
+.step-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.step-btn {
+  padding: 3px 9px;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  font-size: 0.8rem;
+  color: var(--ink);
+}
+
+.step-btn:hover {
+  background: var(--bg-subtle);
+}
+
+.range-slider {
+  width: 140px;
+  accent-color: var(--ink);
+}
+
+/* ==========================================================================
+   Home View — Minimalist Tracklist
+   ========================================================================== */
+.home-header {
+  margin-bottom: 20px;
+}
+
+.home-title {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.home-sub {
+  margin: 4px 0 0;
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+}
+
+/* Minimalist Underline Search */
+.search-wrap {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.search-input {
+  width: 100%;
+  height: 38px;
+  padding: 0 28px 0 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line-strong);
+  border-radius: 0;
+  color: var(--ink);
+  font-size: 0.92rem;
+}
+
+.search-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.search-input:focus {
+  outline: none;
+  border-bottom-color: var(--ink);
+}
+
+.search-clear {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ink-secondary);
+  font-size: 0.85rem;
+  padding: 4px;
+}
+
+/* Clean Underline Category Tabs */
+.setlist-tabs {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 6px;
+  scrollbar-width: none;
+}
+
+.setlist-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.setlist-tab {
+  flex: 0 0 auto;
+  padding: 8px 0 10px;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: color 140ms ease;
+}
+
+.setlist-tab:hover {
+  color: var(--ink-secondary);
+}
+
+.setlist-tab.is-active {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: var(--ink);
+}
+
+.setlist-tab-count {
+  font-size: 0.75rem;
+  margin-left: 3px;
+  opacity: 0.65;
+}
+
+/* Hairline Tracklist */
+.tracklist {
+  display: flex;
+  flex-direction: column;
+}
+
+.track-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 2px;
+  border-bottom: 1px solid var(--line);
+  transition: opacity 140ms ease;
+}
+
+.track-link {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+
+.track-link:hover .track-title {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.track-num {
+  flex: 0 0 24px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.track-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.track-title {
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.track-zh {
+  margin-left: 8px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.track-star {
+  flex: 0 0 auto;
+  padding: 4px 6px;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+.track-star:hover {
+  color: var(--ink);
+}
+
+.track-star.is-saved {
+  color: var(--cue);
+}
+
+.empty-note {
+  padding: 36px 0;
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+/* ==========================================================================
+   Song Reader View — Pure Sheet Lyrics
+   ========================================================================== */
+.reader-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-size: 0.86rem;
+}
+
+.back-link {
+  color: var(--ink-secondary);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 0;
+}
+
+.back-link:hover {
+  color: var(--ink);
+}
+
+.reader-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.song-header {
+  margin-bottom: 16px;
+}
+
+.song-title {
+  margin: 0;
+  font-size: clamp(1.35rem, 4.5vw, 1.7rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.28;
+}
+
+.song-note {
+  margin: 6px 0 0;
+  font-size: 0.84rem;
+  color: var(--ink-secondary);
+  line-height: 1.5;
+}
+
+/* Clean Collapsible Video Area */
+.video-wrap {
+  margin: 14px 0 18px;
+}
+
+.video-wrap.is-pinned {
+  position: sticky;
+  top: calc(var(--header-h) + 6px);
+  z-index: 60;
+  background: var(--bg);
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+.video-meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+  font-size: 0.78rem;
+  color: var(--ink-secondary);
+}
+
+.video-meta-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.video-aspect {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  background: #000;
+}
+
+.video-wrap.is-pinned .video-aspect {
+  padding-top: 40%;
+}
+
+.video-aspect iframe,
+.video-aspect #yt-player-host {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.ts-jump-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-top: 8px;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+/* Single Hairline Phonetic Mode & Legend Toolbar */
+.phonetic-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 9px 0;
+  margin-bottom: 24px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  font-size: 0.84rem;
+}
+
+.phonetic-modes {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.mode-tab {
+  color: var(--ink-muted);
+  padding: 2px 0;
+  border-bottom: 1.5px solid transparent;
+  transition: color 120ms ease;
+}
+
+.mode-tab:hover {
+  color: var(--ink-secondary);
+}
+
+.mode-tab.is-active {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: var(--ink);
+}
+
+.legend-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.legend-chant-word {
+  color: var(--chant);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Lyrics Typography (Calm, Spacious, Natural)
+   ========================================================================== */
+.lyrics-sheet {
+  display: flex;
+  flex-direction: column;
+  gap: calc(1.2rem * var(--lyric-scale));
+}
+
+.stanza-spacer {
+  height: calc(1.1rem * var(--lyric-scale));
+}
+
+.section-heading {
+  margin: 0.8rem 0 0;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.phrase-block {
+  transition: opacity 150ms ease;
+}
+
+/* Subtle left vertical margin mark for fans-only shout lines (zero boxy cards!) */
+.phrase-block.is-pure-chant {
+  border-left: 2px solid var(--chant);
+  padding-left: 12px;
+}
+
+.lyrics-sheet.is-chant-focus .phrase-block:not(.has-chant) {
+  opacity: 0.25;
+}
+
+.lyric-line {
+  margin: 0;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* Original Korean / Cantonese Lyric */
+.lyric-orig {
+  font-family: var(--font-kr);
+  font-size: calc(1.14rem * var(--lyric-scale));
+  font-weight: 500;
+  line-height: 1.52;
+  color: var(--ink);
+}
+
+/* Cantonese Phonetic (廣東話空耳) */
+.lyric-cantonese {
+  margin-top: calc(0.16rem * var(--lyric-scale));
+  font-family: var(--font-hk);
+  font-size: calc(0.98rem * var(--lyric-scale));
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+}
+
+/* Korean Romanization / Cantonese Jyutping */
+.lyric-roman {
+  margin-top: calc(0.14rem * var(--lyric-scale));
+  font-family: var(--font-roman);
+  font-size: calc(0.95rem * var(--lyric-scale));
+  font-weight: 400;
+  line-height: 1.48;
+  color: var(--ink-secondary);
+}
+
+/* Optional Meaning Translation */
+.lyric-trans {
+  margin-top: calc(0.14rem * var(--lyric-scale));
+  font-size: calc(0.9rem * var(--lyric-scale));
+  color: var(--ink-muted);
+}
+
+/* Visibility modes controlled cleanly via data-phonetic attribute */
+.lyrics-sheet[data-phonetic="cantonese"] .lyric-roman {
+  display: none;
+}
+
+.lyrics-sheet[data-phonetic="roman"] .lyric-cantonese {
+  display: none;
+}
+
+.lyrics-sheet[data-phonetic="none"] .lyric-cantonese,
+.lyrics-sheet[data-phonetic="none"] .lyric-roman {
+  display: none;
+}
+
+/* Inline Semantic Spans — Pure Ink & Weight, Zero Pill Boxes */
+.chant-call {
+  color: var(--chant);
+  font-weight: 700;
+}
+
+.stage-cue {
+  color: var(--cue);
+  font-size: 0.92em;
+  font-weight: 500;
+}
+
+.lyric-strike {
+  color: var(--strike);
+  text-decoration: line-through;
+}
+
+.ts-link {
+  font-family: var(--font-mono);
+  font-size: calc(0.76rem * var(--lyric-scale));
+  color: var(--ink-muted);
+  margin-right: 6px;
+  border-bottom: 1px dotted var(--line-strong);
+  vertical-align: baseline;
+}
+
+.ts-link:hover {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+/* ==========================================================================
+   Bottom Song Pager & Footer
+   ========================================================================== */
+.song-pager {
+  margin-top: 44px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.pager-link {
+  max-width: 48%;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.pager-link.is-next {
+  text-align: right;
+  margin-left: auto;
+}
+
+.pager-dir {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.pager-title {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.pager-link:hover .pager-title {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.reader-bottom-tools {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   Slide-over Tracklist Drawer
+   ========================================================================== */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms ease;
+}
+
+.drawer-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.setlist-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 130;
+  width: min(340px, 88vw);
+  background: var(--bg);
+  border-left: 1px solid var(--line-strong);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.setlist-drawer.is-open {
+  transform: translateX(0);
+}
+
+.drawer-header {
+  height: var(--header-h);
+  padding: 0 18px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.drawer-title {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+
+.drawer-search-box {
+  padding: 8px 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 6px 0 24px;
+}
+
+.drawer-song-btn {
+  width: 100%;
+  text-align: left;
+  padding: 10px 18px;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+  border-bottom: 1px solid var(--line);
+}
+
+.drawer-song-btn:hover {
+  background: var(--bg-elevated);
+  color: var(--ink);
+}
+
+.drawer-song-btn.is-current {
+  color: var(--ink);
+  font-weight: 600;
+  background: var(--bg-elevated);
+}
+
+/* ==========================================================================
+   Footer & Quiet Toast
+   ========================================================================== */
+.site-footer {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  border-top: 1px solid var(--line);
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 18px;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.social-link:hover {
+  color: var(--ink);
+}
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(8px);
+  z-index: 200;
+  padding: 7px 14px;
+  border-radius: 4px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 0.8rem;
+  font-weight: 500;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.toast.is-visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
