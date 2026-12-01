@@ -554,6 +554,10 @@
   }
 
   async function init() {
+    const savedColor = localStorage.getItem('ouruhk_chant_color_v1');
+    if (savedColor) {
+      el.html.setAttribute('data-chant-color', savedColor);
+    }
     bindEvents();
     try {
       await loadCatalogData();

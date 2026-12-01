@@ -8,6 +8,7 @@
 
   const STORAGE_KEYS = {
     THEME: 'ouruhk_theme_v3',
+    CHANT_COLOR: 'ouruhk_chant_color_v1',
     SCALE: 'ouruhk_font_scale_v3',
     DIMMER: 'ouruhk_dimmer_v3',
     SAVED: 'ouruhk_saved_songs_v2',
@@ -19,6 +20,15 @@
 
   const FONT_SCALES = [0.9, 1.0, 1.14, 1.28, 1.44];
 
+  const CHANT_COLORS = [
+    { id: 'sky', name: '天藍', legend: '天藍字' },
+    { id: 'amber', name: '橙黃', legend: '橙黃字' },
+    { id: 'ike', name: '螢光綠', legend: '螢光綠字' },
+    { id: 'mint', name: '薄荷青', legend: '薄荷青字' },
+    { id: 'peach', name: '蜜桃橙', legend: '蜜桃橙字' },
+    { id: 'coral', name: '珊瑚紅', legend: '珊瑚紅字' }
+  ];
+
   const state = {
     catalog: null,
     songMap: new Map(),
@@ -29,6 +39,7 @@
     drawerQuery: '',
     currentSongId: null,
     theme: localStorage.getItem(STORAGE_KEYS.THEME) || 'night',
+    chantColor: localStorage.getItem(STORAGE_KEYS.CHANT_COLOR) || 'sky',
     scaleIdx: parseInt(localStorage.getItem(STORAGE_KEYS.SCALE) || '1', 10),
     dimmer: parseInt(localStorage.getItem(STORAGE_KEYS.DIMMER) || '100', 10),
     savedIds: new Set(JSON.parse(localStorage.getItem(STORAGE_KEYS.SAVED) || '[]')),
@@ -56,6 +67,9 @@
   }
   if (!['cantonese', 'roman', 'both', 'none'].includes(state.phoneticMode)) {
     state.phoneticMode = 'cantonese';
+  }
+  if (!CHANT_COLORS.some((c) => c.id === state.chantColor)) {
+    state.chantColor = 'sky';
   }
 
   const dom = {
@@ -99,10 +113,15 @@
     pmodeRoman: document.getElementById('pmode-roman'),
     pmodeBoth: document.getElementById('pmode-both'),
     pmodeNone: document.getElementById('pmode-none'),
+    btnCycleChantColor: document.getElementById('btn-cycle-chant-color'),
+    legendChantLabel: document.getElementById('legend-chant-label'),
 
     lyricsContainer: document.getElementById('lyrics-container'),
     songPager: document.getElementById('song-pager'),
     btnAutoscroll: document.getElementById('btn-autoscroll'),
+    autoscrollBar: document.getElementById('autoscroll-bar'),
+    btnAutoscrollSpeed: document.getElementById('btn-autoscroll-speed'),
+    btnAutoscrollStop: document.getElementById('btn-autoscroll-stop'),
     btnScrollTop: document.getElementById('btn-scroll-top'),
 
     btnOpenDrawer: document.getElementById('btn-open-drawer'),
@@ -130,6 +149,17 @@
   function applyVisualSettings() {
     dom.html.setAttribute('data-theme', state.theme);
     localStorage.setItem(STORAGE_KEYS.THEME, state.theme);
+
+    dom.html.setAttribute('data-chant-color', state.chantColor);
+    localStorage.setItem(STORAGE_KEYS.CHANT_COLOR, state.chantColor);
+
+    const activeColorObj = CHANT_COLORS.find((c) => c.id === state.chantColor) || CHANT_COLORS[0];
+    if (dom.legendChantLabel) {
+      dom.legendChantLabel.textContent = activeColorObj.legend;
+    }
+    document.querySelectorAll('[data-set-chant-color]').forEach((btn) => {
+      btn.classList.toggle('is-active', btn.getAttribute('data-set-chant-color') === state.chantColor);
+    });
 
     const metaColors = { concert: '#000000', night: '#111113', day: '#f7f5f0' };
     if (dom.metaTheme) dom.metaTheme.setAttribute('content', metaColors[state.theme] || '#111113');
@@ -691,7 +721,7 @@
      Gentle Auto-Scroll
      -------------------------------------------------------------------------- */
   const SCROLL_SPEEDS = [0, 26, 44, 66];
-  const SCROLL_NAMES = ['自動滾動歌詞', '自動滾動：慢', '自動滾動：中', '自動滾動：快'];
+  const SCROLL_NAMES = ['自動滾動', '滾動：慢', '滾動：中', '滾動：快'];
   let lastFrame = 0;
 
   function stepAutoScroll(now) {
@@ -718,13 +748,27 @@
     state.autoScrollSpeed = (state.autoScrollSpeed + 1) % 4;
     if (state.autoScrollSpeed === 0) {
       stopAutoScroll();
-    } else {
-      lastFrame = 0;
-      dom.btnAutoscroll.classList.add('is-active');
-      dom.btnAutoscroll.textContent = SCROLL_NAMES[state.autoScrollSpeed];
-      cancelAnimationFrame(state.autoScrollRaf);
-      state.autoScrollRaf = requestAnimationFrame(stepAutoScroll);
+      return;
     }
+
+    // If user is already at/near the bottom, jump cleanly to the start of lyrics before scrolling
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 28) {
+      const startY = dom.lyricsContainer ? Math.max(0, dom.lyricsContainer.offsetTop - 70) : 0;
+      window.scrollTo(0, startY);
+    }
+
+    lastFrame = 0;
+    const label = SCROLL_NAMES[state.autoScrollSpeed];
+    if (dom.btnAutoscroll) {
+      dom.btnAutoscroll.classList.add('is-active');
+      dom.btnAutoscroll.textContent = label;
+    }
+    if (dom.autoscrollBar && dom.btnAutoscrollSpeed) {
+      dom.autoscrollBar.hidden = false;
+      dom.btnAutoscrollSpeed.textContent = state.autoScrollSpeed < 3 ? `${label} (撳加速)` : `${label} (再撳停止)`;
+    }
+    cancelAnimationFrame(state.autoScrollRaf);
+    state.autoScrollRaf = requestAnimationFrame(stepAutoScroll);
   }
 
   function stopAutoScroll() {
@@ -734,6 +778,9 @@
     if (dom.btnAutoscroll) {
       dom.btnAutoscroll.classList.remove('is-active');
       dom.btnAutoscroll.textContent = SCROLL_NAMES[0];
+    }
+    if (dom.autoscrollBar) {
+      dom.autoscrollBar.hidden = true;
     }
   }
 
@@ -793,6 +840,27 @@
         applyVisualSettings();
       });
     });
+
+    document.querySelectorAll('[data-set-chant-color]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const nextColor = btn.getAttribute('data-set-chant-color');
+        const cObj = CHANT_COLORS.find((c) => c.id === nextColor);
+        if (!cObj) return;
+        state.chantColor = cObj.id;
+        applyVisualSettings();
+        showToast(`應援字色：${cObj.name}`);
+      });
+    });
+
+    if (dom.btnCycleChantColor) {
+      dom.btnCycleChantColor.addEventListener('click', () => {
+        const curIdx = CHANT_COLORS.findIndex((c) => c.id === state.chantColor);
+        const nextObj = CHANT_COLORS[(curIdx + 1) % CHANT_COLORS.length];
+        state.chantColor = nextObj.id;
+        applyVisualSettings();
+        showToast(`應援字色：${nextObj.name}`);
+      });
+    }
 
     dom.btnFontDec.addEventListener('click', () => {
       state.scaleIdx = Math.max(0, state.scaleIdx - 1);
@@ -913,6 +981,8 @@
     });
 
     dom.btnAutoscroll.addEventListener('click', cycleAutoScroll);
+    if (dom.btnAutoscrollSpeed) dom.btnAutoscrollSpeed.addEventListener('click', cycleAutoScroll);
+    if (dom.btnAutoscrollStop) dom.btnAutoscrollStop.addEventListener('click', stopAutoScroll);
     dom.btnScrollTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
     dom.btnOpenDrawer.addEventListener('click', openDrawer);
@@ -947,6 +1017,12 @@
     if (reqTheme === 'concert' || reqTheme === 'night' || reqTheme === 'day') {
       state.theme = reqTheme;
       if (reqTheme === 'concert') requestScreenWakeLock(true);
+      applyVisualSettings();
+    }
+
+    const reqColor = params.get('color');
+    if (reqColor && CHANT_COLORS.some((c) => c.id === reqColor)) {
+      state.chantColor = reqColor;
       applyVisualSettings();
     }
 

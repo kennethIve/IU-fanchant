@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ouruhk-fanchants-v4';
+const CACHE_NAME = 'ouruhk-fanchants-v7';
 const CORE_ASSETS = [
   './',
   './index.html',

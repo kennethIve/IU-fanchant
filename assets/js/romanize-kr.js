@@ -230,7 +230,7 @@
       }
     }
 
-    // Assemble string
+    // Assemble string with syllable-level hyphenation within Hangul runs
     let out = '';
     for (let i = 0; i < syls.length; i++) {
       const s = syls[i];
@@ -241,6 +241,9 @@
       const cStr = s.choStr !== null ? s.choStr : CHOSEONG[s.cho];
       const vStr = JUNGSEONG[s.jung];
       const jStr = s.jongStr !== null ? s.jongStr : JONGSEONG[s.jong];
+      if (i > 0 && syls[i - 1].type === 'syl') {
+        out += '-';
+      }
       out += cStr + vStr + jStr;
     }
     return out;
@@ -252,8 +255,8 @@
    * and existing English words!
    */
   const IRREGULAR_WORDS = [
-    [/꽃잎/g, 'kkonnip'],
-    [/나뭇잎/g, 'namunnip']
+    [/꽃잎/g, 'kkon-nip'],
+    [/나뭇잎/g, 'na-mun-nip']
   ];
 
   function romanizeLine(line) {
@@ -268,6 +271,12 @@
     processed = processed.replace(/[\uac00-\ud7a3]+/g, (hangulWord) => {
       return romanizeHangulWord(hangulWord);
     });
+
+    // If a fanchant brace splits a single Korean word like 두려{워} -> du-ryeo{wo} or {너랑}은 -> {neo-rang}eun,
+    // insert a syllable hyphen at the brace boundary so renderer spaces those syllables cleanly too
+    processed = processed
+      .replace(/([a-z])(\{[a-z])/gi, '$1-$2')
+      .replace(/([a-z]\})([a-z])/gi, '$1-$2');
 
     processed = processed.replace(/！/g, '!');
     return processed;

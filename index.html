@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-HK" data-theme="night">
+<html lang="zh-HK" data-theme="night" data-chant-color="sky">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -59,6 +59,18 @@
         </div>
 
         <div class="setting-row">
+          <span class="setting-label">應援字色</span>
+          <div class="inline-options chant-color-options" role="group" aria-label="應援字顏色">
+            <button type="button" class="opt-btn color-opt-btn is-active" data-set-chant-color="sky"><span class="color-dot" data-dot="sky" aria-hidden="true"></span>天藍</button>
+            <button type="button" class="opt-btn color-opt-btn" data-set-chant-color="amber"><span class="color-dot" data-dot="amber" aria-hidden="true"></span>橙黃</button>
+            <button type="button" class="opt-btn color-opt-btn" data-set-chant-color="ike"><span class="color-dot" data-dot="ike" aria-hidden="true"></span>螢光綠</button>
+            <button type="button" class="opt-btn color-opt-btn" data-set-chant-color="mint"><span class="color-dot" data-dot="mint" aria-hidden="true"></span>薄荷青</button>
+            <button type="button" class="opt-btn color-opt-btn" data-set-chant-color="peach"><span class="color-dot" data-dot="peach" aria-hidden="true"></span>蜜桃橙</button>
+            <button type="button" class="opt-btn color-opt-btn" data-set-chant-color="coral"><span class="color-dot" data-dot="coral" aria-hidden="true"></span>珊瑚紅</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
           <span class="setting-label">字體大小</span>
           <div class="step-group">
             <button type="button" class="step-btn" id="btn-font-dec" aria-label="縮小字體">A−</button>
@@ -107,6 +119,7 @@
 
           <div class="reader-actions">
             <button type="button" class="nav-text-btn" id="btn-toggle-video">▶ 練習影片</button>
+            <button type="button" class="nav-text-btn" id="btn-autoscroll">自動滾動</button>
             <button type="button" class="nav-text-btn" id="btn-reader-bookmark" title="加入必練收藏">
               <span id="reader-bookmark-label">☆ 收藏</span>
             </button>
@@ -145,7 +158,9 @@
           </div>
 
           <div class="legend-inline">
-            <span><span class="legend-chant-word">紅字</span>＝應援</span>
+            <button type="button" class="legend-color-btn" id="btn-cycle-chant-color" title="點擊切換應援字顏色">
+              <span><span class="legend-chant-word" id="legend-chant-label">天藍字</span>＝應援 · 換色</span>
+            </button>
           </div>
         </div>
 
@@ -156,9 +171,14 @@
         <nav class="song-pager" id="song-pager" aria-label="上下首切換"></nav>
 
         <div class="reader-bottom-tools">
-          <button type="button" class="nav-text-btn" id="btn-autoscroll">自動滾動歌詞</button>
-          <span>·</span>
           <button type="button" class="nav-text-btn" id="btn-scroll-top">↑ 回到頂部</button>
+        </div>
+
+        <!-- Minimalist Floating Control Shown ONLY While Auto-Scrolling -->
+        <div class="autoscroll-bar" id="autoscroll-bar" hidden aria-live="polite">
+          <button type="button" class="autoscroll-bar-btn" id="btn-autoscroll-speed">滾動：慢</button>
+          <span style="opacity:0.35;">|</span>
+          <button type="button" class="autoscroll-bar-btn" id="btn-autoscroll-stop" aria-label="停止自動滾動">停止 ✕</button>
         </div>
       </article>
     </main>

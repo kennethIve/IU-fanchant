@@ -179,6 +179,13 @@
     return parts.join('');
   }
 
+  function formatRomanSyllableGaps(html) {
+    return html
+      .split(/(<[^>]+>)/g)
+      .map((part) => (part.startsWith('<') ? part : part.replace(/-/g, '<span class="rm-gap" aria-hidden="true"></span>')))
+      .join('');
+  }
+
   function classifyRawLine(line) {
     const trimmed = line.trim();
     if (trimmed.startsWith('>')) {
@@ -274,6 +281,7 @@
 
       const parsedLines = classified.map((item) => {
         const rendered = renderInlineMarkup(item.content);
+        const lineHtml = item.role === 'roman' ? formatRomanSyllableGaps(rendered.html) : rendered.html;
         layers[item.role] = true;
         if (rendered.hasChant) {
           blockHasChant = true;
@@ -292,7 +300,7 @@
         return {
           role: item.role,
           raw: item.content,
-          html: rendered.html,
+          html: lineHtml,
           hasChant: rendered.hasChant
         };
       });

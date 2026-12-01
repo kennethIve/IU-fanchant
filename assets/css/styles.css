@@ -33,10 +33,18 @@
   --ink-secondary: #9d9990;
   --ink-muted: #66635c;
 
-  --chant: #ff5c6c;
+  --chant: #62c4ff;
   --cue: #d4b46a;
+  --star: #d4b46a;
   --strike: #5c5953;
   --accent: #efede8;
+
+  --dot-sky: #62c4ff;
+  --dot-amber: #f6b84c;
+  --dot-ike: #cbe66e;
+  --dot-mint: #5eead4;
+  --dot-peach: #ff9e7d;
+  --dot-coral: #ff5c6c;
 
   --logo-filter: none;
 }
@@ -57,10 +65,18 @@
   --ink-secondary: #8e8a80;
   --ink-muted: #58554f;
 
-  --chant: #f25767;
+  --chant: #58b9f5;
   --cue: #c9ab63;
+  --star: #c9ab63;
   --strike: #4d4a45;
   --accent: #dfddd6;
+
+  --dot-sky: #58b9f5;
+  --dot-amber: #edb045;
+  --dot-ike: #c2de64;
+  --dot-mint: #54dec8;
+  --dot-peach: #f49372;
+  --dot-coral: #f25767;
 
   --logo-filter: opacity(0.86);
 }
@@ -81,13 +97,55 @@
   --ink-secondary: #666259;
   --ink-muted: #948f84;
 
-  --chant: #cc293b;
+  --chant: #0369a1;
   --cue: #8c6b1f;
+  --star: #9a6f18;
   --strike: #a8a399;
   --accent: #18181a;
 
+  --dot-sky: #0369a1;
+  --dot-amber: #b45309;
+  --dot-ike: #3f6212;
+  --dot-mint: #0f766e;
+  --dot-peach: #c2410c;
+  --dot-coral: #cc293b;
+
   --logo-filter: invert(0.9) contrast(1.15);
 }
+
+/* --------------------------------------------------------------------------
+   Selectable Fanchant Accent Colors (Auto-adapted per Background Theme)
+   -------------------------------------------------------------------------- */
+/* 1. Sky Blue (天藍 — Default) */
+[data-chant-color="sky"] { --chant: #62c4ff; --cue: #d4b46a; }
+[data-theme="concert"][data-chant-color="sky"] { --chant: #58b9f5; --cue: #c9ab63; }
+[data-theme="day"][data-chant-color="sky"] { --chant: #0369a1; --cue: #8c6b1f; }
+
+/* 2. Warm Amber (橙黃 — Shifts stage cues to cool slate to prevent hue clash) */
+[data-chant-color="amber"] { --chant: #f6b84c; --cue: #8fb4cc; }
+[data-theme="concert"][data-chant-color="amber"] { --chant: #edb045; --cue: #84a8bf; }
+[data-theme="day"][data-chant-color="amber"] { --chant: #b45309; --cue: #3b6380; }
+
+/* 3. I-KE Lightstick Lime (螢光綠 — Deep olive ink on daylight paper) */
+[data-chant-color="ike"] { --chant: #cbe66e; --cue: #d4b46a; }
+[data-theme="concert"][data-chant-color="ike"] { --chant: #c2de64; --cue: #c9ab63; }
+[data-theme="day"][data-chant-color="ike"] { --chant: #3f6212; --cue: #8c6b1f; }
+
+/* 4. Mint Teal (薄荷青) */
+[data-chant-color="mint"] { --chant: #5eead4; --cue: #d4b46a; }
+[data-theme="concert"][data-chant-color="mint"] { --chant: #54dec8; --cue: #c9ab63; }
+[data-theme="day"][data-chant-color="mint"] { --chant: #0f766e; --cue: #8c6b1f; }
+
+/* 5. Warm Peach (蜜桃橙 — Shifts stage cues to cool slate to prevent hue clash) */
+[data-chant-color="peach"] { --chant: #ff9e7d; --cue: #8fb4cc; }
+[data-theme="concert"][data-chant-color="peach"] { --chant: #f49372; --cue: #84a8bf; }
+[data-theme="day"][data-chant-color="peach"] { --chant: #c2410c; --cue: #3b6380; }
+
+/* 6. Classic Coral Red (珊瑚紅) */
+[data-chant-color="coral"] { --chant: #ff5c6c; --cue: #d4b46a; }
+[data-theme="concert"][data-chant-color="coral"] { --chant: #f25767; --cue: #c9ab63; }
+[data-theme="day"][data-chant-color="coral"] { --chant: #cc293b; --cue: #8c6b1f; }
+
 
 /* ==========================================================================
    Base & Reset
@@ -254,7 +312,8 @@ img {
 .inline-options {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 8px 12px;
 }
 
 .opt-btn {
@@ -273,6 +332,30 @@ img {
   font-weight: 600;
   border-bottom-color: var(--ink);
 }
+
+.color-opt-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.color-opt-btn.is-active {
+  border-bottom-color: var(--chant);
+}
+
+.color-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: 0 0 8px;
+}
+
+.color-dot[data-dot="sky"] { background: var(--dot-sky); }
+.color-dot[data-dot="amber"] { background: var(--dot-amber); }
+.color-dot[data-dot="ike"] { background: var(--dot-ike); }
+.color-dot[data-dot="mint"] { background: var(--dot-mint); }
+.color-dot[data-dot="peach"] { background: var(--dot-peach); }
+.color-dot[data-dot="coral"] { background: var(--dot-coral); }
 
 .step-group {
   display: inline-flex;
@@ -459,7 +542,7 @@ img {
 }
 
 .track-star.is-saved {
-  color: var(--cue);
+  color: var(--star);
 }
 
 .empty-note {
@@ -475,9 +558,10 @@ img {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  flex-wrap: wrap;
+  gap: 8px 12px;
   margin-bottom: 18px;
-  font-size: 0.86rem;
+  font-size: 0.85rem;
 }
 
 .back-link {
@@ -486,6 +570,7 @@ img {
   align-items: center;
   gap: 4px;
   padding: 4px 0;
+  white-space: nowrap;
 }
 
 .back-link:hover {
@@ -495,7 +580,38 @@ img {
 .reader-actions {
   display: flex;
   align-items: center;
-  gap: 14px;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+
+.reader-actions .nav-text-btn {
+  white-space: nowrap;
+}
+
+.autoscroll-bar {
+  position: fixed;
+  right: 16px;
+  bottom: 18px;
+  z-index: 95;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 13px;
+  border-radius: 4px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line-strong);
+  font-size: 0.8rem;
+  color: var(--ink);
+}
+
+.autoscroll-bar-btn {
+  font-size: 0.8rem;
+  color: var(--ink);
+}
+
+.autoscroll-bar-btn:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .song-header {
@@ -623,6 +739,20 @@ img {
   color: var(--ink-muted);
 }
 
+.legend-color-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  padding: 2px 0;
+  transition: color 120ms ease;
+}
+
+.legend-color-btn:hover {
+  color: var(--ink);
+}
+
 .legend-chant-word {
   color: var(--chant);
   font-weight: 600;
@@ -690,12 +820,18 @@ img {
 
 /* Korean Romanization / Cantonese Jyutping */
 .lyric-roman {
-  margin-top: calc(0.14rem * var(--lyric-scale));
+  margin-top: calc(0.16rem * var(--lyric-scale));
   font-family: var(--font-roman);
   font-size: calc(0.95rem * var(--lyric-scale));
   font-weight: 400;
-  line-height: 1.48;
+  line-height: 1.52;
+  word-spacing: 0.46em;
   color: var(--ink-secondary);
+}
+
+.rm-gap {
+  display: inline-block;
+  width: 0.27em;
 }
 
 /* Optional Meaning Translation */
