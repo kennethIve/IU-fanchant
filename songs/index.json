@@ -2,7 +2,7 @@
   "site": {
     "title": "OurUhk • 我們IU香港後援會",
     "subtitle": "IU 演唱會應援及廣東話空耳指南",
-    "updated": "2026-12-01"
+    "updated": "2026-12-02"
   },
   "setlists": [
     {
@@ -36,7 +36,8 @@
         "11_Heart",
         "16_Twenty-three",
         "19_Lilac",
-        "01_My_sea"
+        "01_My_sea",
+        "20_Love_wins_all"
       ]
     },
     {
@@ -596,6 +597,33 @@
         "00:07"
       ],
       "raw": "---\nid: 19_Lilac\norder: 19\ntitle: 라일락 (Lilac)\ntitle_kr: 라일락\ntitle_en: Lilac\ntitle_zh: 丁香花\nyoutube: https://youtu.be/LqfimuFAFJ8\nstart: 0\ndifficulty: 重點應援\nsetlists: [hereh-hk, high-fanchant]\nnote: 超經典應援！包含改詞應援、舞台左／右邊 Uaena 分區接唱及「내 청춘은 아이유!」。\n---\n\n[00:07] {안녕 라일락 우리의 라일락}\n> {晏孃 拉依勒 烏理誒 拉依勒}\n~ {an-nyeong ra-il-lak u-ri-ui ra-il-lak}\n\n{아.이.유}\n> {阿.依.U}\n~ {a.i.yu}\n\n===\n\n나리는 꽃가루에 눈이 따끔해 {(아야)}\n> 拿理能 割加嚕誒 奴尼 打金Hea {(阿呀)}\n~ na-ri-neun kkot-ga-ru-e nu-ni tta-kkeum-hae {(a-ya)}\n\n눈물이 고여도 꾹 참을래 {(아.이.유)}\n> 暖舞理 高喲都 谷 參舞呢 {(阿.依.U)}\n~ nun-mu-ri go-yeo-do kkuk cha-meul-lae {(a.i.yu)}\n\n내 마음 한켠 비밀스런 오르골에 넣어두고서\n> 呢 媽暗 慳權 比美思鄰 哦嚕高呢 挪哦都高梳\n~ nae ma-eum han-kyeon bi-mil-seu-reon o-reu-go-re neo-eo-du-go-seo\n\n영원히 되감을 순간이니까 {(소.중.해)}\n> 雍換希 堆加舞 順加尼尼加 {(梳.中.Hea)}\n~ yeong-won-hi doe-ga-meul sun-ga-ni-ni-kka {(so.jung.hae)}\n\n===\n\n우리 둘의 마지막 페이지를 {잘 부탁해}\n> 烏理 都呢 媽知擘 Pe依知鄰 {齋 布他茄}\n~ u-ri du-rui ma-ji-mak pe-i-ji-reul {jal bu-ta-kae}\n\n어느 작별이 이보다 완벽할까 {(라.일.락)}\n> 哦奴 作波理 依波打 還波卡加 {(拉.依.勒)}\n~ eo-neu jak-byeo-ri i-bo-da wan-byeo-kal-kka {(ra.il.rak)}\n\nLove me only 'till this spring\n\n===\n\n{오 라일락 꽃이 지는 날 goodbye}\n> {哦 拉依勒 高次 知能 拿 goodbye}\n~ {o ra-il-lak kko-chi ji-neun nal goodbye}\n\n이런 결말이 어울려\n> 依鄰 嬌媽理 哦烏羅\n~ i-reon gyeol-ma-ri eo-ul-lyeo\n\n안녕 꽃잎 같은 {안녕}\n> 晏孃 幹捏 加吞 {晏孃 (舞台左邊Uaena)}\n~ an-nyeong kkon-nip ga-teun {an-nyeong}\n\n{하이얀 우리 봄날의 climax}\n> {哈依晏 (舞台右邊Uaena) 烏理 泵拿呢 climax}\n~ {ha-i-yan u-ri bom-na-rui climax}\n\n아 얼마나 기쁜 일이야 {(함성)}\n> 阿 哦媽拿 機賓 依理呀 {(歡呼)}\n~ a eol-ma-na gi-ppeun i-ri-ya {(歡呼)}\n\n===\n\n{Ooh, ooh}\n\nLove me only 'till this spring\n\n{봄바람처럼}\n> {泵巴攬初冧}\n~ {bom-ba-ram-cheo-reom}\n\n{Ooh, ooh}\n\nLove me only 'till this spring\n\n{봄바람처럼}\n> {泵巴攬初冧}\n~ {bom-ba-ram-cheo-reom}\n\n===\n\n{함께해서 좋은 날}\n> {含嘅Hea梳 早恩 拿}\n~ {ham-kke-hae-seo jo-eun nal}\n\n===\n\n기분이 달아 콧노래 부르네 {(랄라)}\n> 機布尼 打啦 昆奴呢 布嚕呢 {(拉啦)}\n~ gi-bu-ni da-ra kon-no-rae bu-reu-ne {(ral-la)}\n\n입꼬리는 살짝 올린 채\n> 葉高理能 沙宅 哦連 車\n~ ip-kko-ri-neun sal-jjak ol-lin chae\n\n어쩜 이렇게 하늘은 더 바람은 또 완벽한 건지\n> 哦針 依羅茄 哈奴鄰 多 巴啦問 都 還波勤 幹知\n~ eo-jjeom i-reo-ke ha-neu-reun deo ba-ra-meun tto wan-byeo-kan geon-ji\n\n{(딴 딴 딴 딴 따아안)}\n> {(單 單 單 單 打阿晏)}\n~ {(ttan ttan ttan ttan tta-a-an)}\n\n~~오늘따라 내 모습 맘에 들어~~\n> ~~哦奴打啦 呢 摸十 媽咩 都羅~~\n~ ~~o-neul-tta-ra nae mo-seup ma-me deu-reo~~\n\n{(오늘따라 아이유 맘에 들어)}\n> {(哦奴打啦 阿依U 媽咩 都羅)}\n~ {(o-neul-tta-ra a-i-yu ma-me deu-reo)}\n\n===\n\n처음 만난 그날처럼 {예쁘다고} {~~말해줄래~~} {(말해줄게)}\n> 初暗 慢難 古拿初冧 {耶布打高} {~~媽Hea豬呢~~} {(媽Hea豬嘅)}\n~ cheo-eum man-nan geu-nal-cheo-reom {ye-ppeu-da-go} {~~mal-hae-jul-lae~~} {(mal-hae-jul-ge)}\n\n어느 이별이 이토록 달콤할까 {(라.일.락)}\n> 哦奴 依波理 依拖六 打襟哈加 {(拉.依.勒)}\n~ eo-neu i-byeo-ri i-to-rok dal-kom-hal-kka {(ra.il.rak)}\n\nLove resembles misty dream\n\n===\n\n{오 라일락 꽃이 지는 날 goodbye}\n> {哦 拉依勒 高次 知能 拿 goodbye}\n~ {o ra-il-lak kko-chi ji-neun nal goodbye}\n\n이런 결말이 어울려\n> 依鄰 嬌媽理 哦烏羅\n~ i-reon gyeol-ma-ri eo-ul-lyeo\n\n안녕 꽃잎 같은 {안녕}\n> 晏孃 幹捏 加吞 {晏孃 (舞台左邊Uaena)}\n~ an-nyeong kkon-nip ga-teun {an-nyeong}\n\n{하이얀 우리 봄날의 climax}\n> {哈依晏 (舞台右邊Uaena) 烏理 泵拿呢 climax}\n~ {ha-i-yan u-ri bom-na-rui climax}\n\n아 얼마나 기쁜 일이야 {(함성)}\n> 阿 哦媽拿 機賓 依理呀 {(歡呼)}\n~ a eol-ma-na gi-ppeun i-ri-ya {(歡呼)}\n\n===\n\n{Ooh, ooh}\n\nLove resembles misty dream\n\n{뜬구름처럼}\n> {頓古冧初冧}\n~ {tteun-gu-reum-cheo-reom}\n\n{Ooh, ooh}\n\nLove resembles misty dream\n\n{뜬구름처럼}\n> {頓古冧初冧}\n~ {tteun-gu-reum-cheo-reom}\n\n===\n\n너도 언젠가 날 잊게 될까\n> 挪都 安珍加 拿 熱嘅 堆加\n~ neo-do eon-jen-ga nal it-ge doel-kka\n\n지금 표정과 오늘의 향기도\n> 知金 飄狀瓜 哦奴呢 香機都\n~ ji-geum pyo-jeong-gwa o-neu-rui hyang-gi-do\n\n단잠 사이에 스쳐간\n> 單針 沙依誒 思初間\n~ dan-jam sa-i-e seu-chyeo-gan\n\n봄날의 꿈처럼\n> 泵拿呢 金初冧\n~ bom-na-rui kkum-cheo-reom\n\n===\n\n{내 청춘은 아이유!}\n> {呢 蒼處能 阿依U!}\n~ {nae cheong-chu-neun a-i-yu!}\n\n===\n\n{오 라일락 꽃이 지는 날 goodbye}\n> {哦 拉依勒 高次 知能 拿 goodbye}\n~ {o ra-il-lak kko-chi ji-neun nal goodbye}\n\n너의 대답이 날 울려\n> 挪誒 爹打比 拿 烏羅\n~ neo-ui dae-da-bi nal ul-lyeo\n\n안녕 약속 같은 {안녕}\n> 晏孃 約熟 加吞 {晏孃 (舞台左邊Uaena)}\n~ an-nyeong yak-sok ga-teun {an-nyeong}\n\n{하이얀 우리 봄날의 climax}\n> {哈依晏 (舞台右邊Uaena) 烏理 泵拿呢 climax}\n~ {ha-i-yan u-ri bom-na-rui climax}\n\n아 얼마나 기쁜 일이야 {(함성)}\n> 阿 哦媽拿 機賓 依理呀 {(歡呼)}\n~ a eol-ma-na gi-ppeun i-ri-ya {(歡呼)}\n\n===\n\n{Ooh, ooh}\n\nLove me only 'till this spring\n\n{봄바람처럼}\n> {泵巴攬初冧}\n~ {bom-ba-ram-cheo-reom}\n\n{Ooh, ooh}\n\nLove me only 'till this spring\n\n{봄바람처럼}\n> {泵巴攬初冧}\n~ {bom-ba-ram-cheo-reom}\n\n{Ooh, ooh}\n\nLove resembles misty dream\n\n{뜬구름처럼}\n> {頓古冧初冧}\n~ {tteun-gu-reum-cheo-reom}\n\n{Ooh, ooh}\n\nLove resembles misty dream\n\n{뜬구름처럼}\n> {頓古冧初冧}\n~ {tteun-gu-reum-cheo-reom}\n\n===\n\n{(함성)}\n> {(歡呼)}\n"
+    },
+    {
+      "id": "20_Love_wins_all",
+      "aliases": [],
+      "order": 20,
+      "file": "songs/20_Love_wins_all.md",
+      "title": "未命名歌曲",
+      "title_kr": "",
+      "title_en": "",
+      "title_zh": "",
+      "youtube": "https://youtu.be/JleoAppaxi0",
+      "youtube_id": "JleoAppaxi0",
+      "start": 0,
+      "difficulty": "重點應援",
+      "setlists": [
+        "hereh-hk",
+        "high-fanchant",
+        "sing-along"
+      ],
+      "note": "",
+      "layers": {
+        "cantonese": true,
+        "roman": true,
+        "chant": false
+      },
+      "timestamps": [],
+      "raw": "---\nid: 20_Love_wins_all\norder: 20\ntitle: 未命名歌曲\ntitle_kr: \ntitle_en: \ntitle_zh: \nyoutube: https://youtu.be/JleoAppaxi0\nstart: 0\ndifficulty: 重點應援\nsetlists: [hereh-hk, high-fanchant, sing-along]\nnote: \n---\n\nDearest, darling, my universe\n\n날 데려가 줄래?\n> 拿 爹囉嫁 住呢?\n~ nal de-ryeo-ga jul-lae?\n\n나의 이 가난한 상상력으론\n> 拿野 姨 卡那能 潺潺落決聾\n~ na-ui i ga-nan-han sang-sang-nyeo-geu-ron\n\n떠올릴 수 없는 곳으로\n> 多嗚鏈 輸 惡能 谷斯鑼\n~ tteo-ol-lil su eom-neun go-seu-ro\n\n===\n\n저기 멀리 from Earth to Mars\n> 錯嘰 摸鏈 from Earth to Mars\n~ jeo-gi meol-li from Earth to Mars\n\n꼭 같이 가줄래?\n> 谷 卡次 嫁住呢?\n~ kkok ga-chi ga-jul-lae?\n\n그곳이 어디든\n> 決谷斯 餓跌等\n~ geu-go-si eo-di-deun\n\n오랜 외로움, 그 반대말을 찾아서\n> 噢靚 喂落換, 決 班爹馬鄰 擦搾傻\n~ o-raen oe-ro-um, geu ban-dae-ma-reul cha-ja-seo\n\n===\n\n어떤 실수로\n> 哦當 是輸路\n~ eo-tteon sil-su-ro\n\n이토록 우리는 함께일까?\n> 姨吐路 估鏈鄰 含嘅姨家?\n~ i-to-rok u-ri-neun ham-kke-il-kka?\n\n===\n\n세상에게서 도망쳐 run on\n> 世潺誒嘅梳 多盲初 run on\n~ se-sang-e-ge-seo do-mang-chyeo run on\n\n나와 저 끝까지 가줘 my lover\n> 拿嘩 錯決家字 嫁咗 my lover\n~ na-wa jeo kkeut-kka-ji ga-jwo my lover\n\n나쁜 결말일까?\n> 拿本 腳馬鏈嫁?\n~ na-ppeun gyeol-ma-ril-kka?\n\n길 잃은 우리 둘 mm\n> 嘰 鏈鏈 烏鏈 吐 Hmm\n~ gil i-reun u-ri dul mm\n\n===\n\n부서지도록 나를 꼭 안아\n> 搬梳知都路 拿鄰 谷 嫁那\n~ bu-seo-ji-do-rok na-reul kkok a-na\n\n더 사랑히 내게 입 맞춰 lover\n> 陀 沙冷嘻 呢嘅 業 乜錯 lover\n~ deo sa-rang-hi nae-ge ip mat-chwo lover\n\nLove is all, love is all\n\nLove, love, love, love\n\n===\n\n결국, 그럼에도\n> 腳局, 決浪咩到\n~ gyeol-guk, geu-reo-me-do\n\n어째서 우리는 서로일까?\n> 哦借梳 烏鏈鄰 梳路姨家\n~ eo-jjae-seo u-ri-neun seo-ro-il-kka?\n\n===\n\n세상에게서 도망쳐 run on\n> 世潺誒嘅梳 多盲初 run on\n~ se-sang-e-ge-seo do-mang-chyeo run on\n\n나와 저 끝까지 가줘 my lover\n> 拿嘩 錯決家字 嫁咗 my lover\n~ na-wa jeo kkeut-kka-ji ga-jwo my lover\n\n나쁜 결말일까?\n> 拿本 腳馬鏈嫁?\n~ na-ppeun gyeol-ma-ril-kka?\n\n길 잃은 우리 둘 mm\n> 嘰 鏈鏈 烏鏈 吐 Hmm\n~ gil i-reun u-ri dul mm\n\n===\n\n찬찬히 너를 두 눈에 담아\n> 臟臟鏈 挪鄰 吐 亂呢 擔嗎\n~ chan-chan-hi neo-reul du nu-ne da-ma\n\n한 번 더 편안히 웃어주렴\n> 狠 幫 陀 旁那鏈 嗚梳住浪\n~ han beon deo pyeo-nan-hi u-seo-ju-ryeom\n\n유영하듯 떠오른\n> 魚仰哈特 多奧暖\n~ yu-yeong-ha-deut tteo-o-reun\n\n그날 그 밤처럼\n> 決奶 決 板錯浪\n~ geu-nal geu bam-cheo-reom\n\n나와 함께 겁 없이 저물어줄래?\n> 拿嘩 含嘅 角 博斯 錯妹囉住呢\n~ na-wa ham-kke geop eop-si jeo-mu-reo-jul-lae?\n\n===\n\n산산히 나를 더 망쳐 ruiner\n> 山山鏈 拿鄰 多盲初 ruiner\n~ san-san-hi na-reul deo mang-chyeo ruiner\n\n너와 슬퍼지고 싶어 my lover\n> 鑼嘩 攝婆字告 攝破 my lover\n~ neo-wa seul-peo-ji-go si-peo my lover\n\n===\n\n필연에게서 도망쳐 run on\n> 撇浪呢嘅梳 多盲初 run on\n~ pi-ryeo-ne-ge-seo do-mang-chyeo run on\n\n나와 저 끝까지 가줘 my lover\n> 拿嘩 錯決家字 嫁咗 my lover\n~ na-wa jeo kkeut-kka-ji ga-jwo my lover\n\n일부러 나란히 길 잃은 우리 두 사람\n> 而本囉 那躝鏈 揭 鏈鄰 烏鏈 吐 沙籃\n~ il-bu-reo na-ran-hi gil i-reun u-ri du sa-ram\n\n===\n\n부서지도록 나를 꼭 안아\n> 本梳知都碌 拿鄰 谷 嫁那\n~ bu-seo-ji-do-rok na-reul kkok a-na\n\n더 사랑히 내게 입 맞춰 lover\n> 陀 沙冷嘻 呢嘅 業 乜錯 lover\n~ deo sa-rang-hi nae-ge ip mat-chwo lover\n\nOur love wins all, love wins all\n\nLove, love, love, love\n"
     }
   ]
 }
