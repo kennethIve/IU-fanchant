@@ -1,7 +1,7 @@
 ---
 id: 20_Love_wins_all
 order: 20
-title: 未命名歌曲
+title: Love wins all
 title_kr: 
 title_en: 
 title_zh: 
