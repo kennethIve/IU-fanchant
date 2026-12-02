@@ -13,7 +13,7 @@ note: 超經典應援！包含改詞應援、舞台左／右邊 Uaena 分區接�
 ---
 
 [00:07] {안녕 라일락 우리의 라일락}
-> {晏孃 拉依勒 烏唎誒 拉依勒}
+> {晏孃 拉依勒 烏理誒 拉依勒}
 ~ {an-nyeong ra-il-lak u-ri-ui ra-il-lak}
 
 {아.이.유}
@@ -23,29 +23,29 @@ note: 超經典應援！包含改詞應援、舞台左／右邊 Uaena 分區接�
 ===
 
 나리는 꽃가루에 눈이 따끔해 {(아야)}
-> 那唎能 谷加錄誒 嚕咧 打金咩{(啊也)}
+> 拿理能 割加嚕誒 奴尼 打金Hea {(阿呀)}
 ~ na-ri-neun kkot-ga-ru-e nu-ni tta-kkeum-hae {(a-ya)}
 
 눈물이 고여도 꾹 참을래 {(아.이.유)}
-> 卵妹哩 告喲都 谷 參問呢{(阿.依.U)}
+> 暖舞理 高喲都 谷 參舞呢 {(阿.依.U)}
 ~ nun-mu-ri go-yeo-do kkuk cha-meul-lae {(a.i.yu)}
 
 내 마음 한켠 비밀스런 오르골에 넣어두고서
-> 呢 嗎暗 慳抗 撇秒詩朗 我碌告呢 羅我吐告傻
+> 呢 媽暗 慳權 比美思鄰 哦嚕高呢 挪哦都高梳
 ~ nae ma-eum han-kyeon bi-mil-seu-reon o-reu-go-re neo-eo-du-go-seo
 
 영원히 되감을 순간이니까 {(소.중.해)}
-> 雍旺連 退鑒問 順間咧列加 {(梳.重.hea)}
+> 雍換希 堆加舞 順加尼尼加 {(梳.中.Hea)}
 ~ yeong-won-hi doe-ga-meul sun-ga-ni-ni-kka {(so.jung.hae)}
 
 ===
 
 우리 둘의 마지막 페이지를 {잘 부탁해}
-> 胡唎 Two呢 嗎支擘 劈依字鄰 {踩 潑他茄}
+> 烏理 都呢 媽知擘 Pe依知鄰 {齋 布他茄}
 ~ u-ri du-rui ma-ji-mak pe-i-ji-reul {jal bu-ta-kae}
 
 어느 작별이 이보다 완벽할까 {(라.일.락)}
-> 屙攣 拆破唎 依波打 還駁肯加{(拉.依.勒)}
+> 哦奴 作波理 依波打 還波卡加 {(拉.依.勒)}
 ~ eo-neu jak-byeo-ri i-bo-da wan-byeo-kal-kka {(ra.il.rak)}
 
 Love me only 'till this spring
@@ -53,23 +53,23 @@ Love me only 'till this spring
 ===
 
 {오 라일락 꽃이 지는 날 goodbye}
-> {奧 拉依勒 谷次 字能 乃 goodbye}
+> {哦 拉依勒 高次 知能 拿 goodbye}
 ~ {o ra-il-lak kko-chi ji-neun nal goodbye}
 
 이런 결말이 어울려
-> 依朗 卻馬唎 我烏囉
+> 依鄰 嬌媽理 哦烏羅
 ~ i-reon gyeol-ma-ri eo-ul-lyeo
 
 안녕 꽃잎 같은 {안녕}
-> 晏孃 谷葉 格吞 {晏孃 (舞台左邊Uaena)}
+> 晏孃 幹捏 加吞 {晏孃 (舞台左邊Uaena)}
 ~ an-nyeong kkon-nip ga-teun {an-nyeong}
 
 {하이얀 우리 봄날의 climax}
-> {哈依吔 (舞台右邊Uaena) 胡唎 碰乃呢 climax}
+> {哈依晏 (舞台右邊Uaena) 烏理 泵拿呢 climax}
 ~ {ha-i-yan u-ri bom-na-rui climax}
 
 아 얼마나 기쁜 일이야 {(함성)}
-> 啊 愛嗎那 揭搬 依唎啊 {(歡呼)}
+> 阿 哦媽拿 機賓 依理呀 {(歡呼)}
 ~ a eol-ma-na gi-ppeun i-ri-ya {(歡呼)}
 
 ===
@@ -79,7 +79,7 @@ Love me only 'till this spring
 Love me only 'till this spring
 
 {봄바람처럼}
-> {碰怕攬初浪}
+> {泵巴攬初冧}
 ~ {bom-ba-ram-cheo-reom}
 
 {Ooh, ooh}
@@ -87,49 +87,49 @@ Love me only 'till this spring
 Love me only 'till this spring
 
 {봄바람처럼}
-> {碰怕攬初浪}
+> {泵巴攬初冧}
 ~ {bom-ba-ram-cheo-reom}
 
 ===
 
 {함께해서 좋은 날}
-> {含嘅hea梳 草銀 乃}
+> {含嘅Hea梳 早恩 拿}
 ~ {ham-kke-hae-seo jo-eun nal}
 
 ===
 
 기분이 달아 콧노래 부르네 {(랄라)}
-> 嘰本唎 打那 曲𤓓呢 陪攣呢 {(拉啦)}
+> 機布尼 打啦 昆奴呢 布嚕呢 {(拉啦)}
 ~ gi-bu-ni da-ra kon-no-rae bu-reu-ne {(ral-la)}
 
 입꼬리는 살짝 올린 채
-> 葉歌唎能 晒宅 烏年 車
+> 葉高理能 沙宅 哦連 車
 ~ ip-kko-ri-neun sal-jjak ol-lin chae
 
 어쩜 이렇게 하늘은 더 바람은 또 완벽한 건지
-> 哦裝 依樂茄 下攣能 妥 怕攬蚊 督 還駁肯 幹支
+> 哦針 依羅茄 哈奴鄰 多 巴啦問 都 還波勤 幹知
 ~ eo-jjeom i-reo-ke ha-neu-reun deo ba-ra-meun tto wan-byeo-kan geon-ji
 
 {(딴 딴 딴 딴 따아안)}
-> {(彈 彈 彈 彈 打啊晏)}
+> {(單 單 單 單 打阿晏)}
 ~ {(ttan ttan ttan ttan tta-a-an)}
 
 ~~오늘따라 내 모습 맘에 들어~~
-> ~~奧鳥打喇 呢 摸順 嗎咩 突羅~~
+> ~~哦奴打啦 呢 摸十 媽咩 都羅~~
 ~ ~~o-neul-tta-ra nae mo-seup ma-me deu-reo~~
 
 {(오늘따라 아이유 맘에 들어)}
-> {(奧攣打那 I伊U 嗎咩 脫羅)}
+> {(哦奴打啦 阿依U 媽咩 都羅)}
 ~ {(o-neul-tta-ra a-i-yu ma-me deu-reo)}
 
 ===
 
 처음 만난 그날처럼 {예쁘다고} {~~말해줄래~~} {(말해줄게)}
-> 初嗯 萬能 缺賴初浪 {耶本打告} {~~買呢住呢~~} {(買呢住嘅)}
+> 初暗 慢難 古拿初冧 {耶布打高} {~~媽Hea豬呢~~} {(媽Hea豬嘅)}
 ~ cheo-eum man-nan geu-nal-cheo-reom {ye-ppeu-da-go} {~~mal-hae-jul-lae~~} {(mal-hae-jul-ge)}
 
 어느 이별이 이토록 달콤할까 {(라.일.락)}
-> 屙攣 依駁唎 二拖六 太空媽嫁 {(拉.依.勒)}
+> 哦奴 依波理 依拖六 打襟哈加 {(拉.依.勒)}
 ~ eo-neu i-byeo-ri i-to-rok dal-kom-hal-kka {(ra.il.rak)}
 
 Love resembles misty dream
@@ -137,24 +137,23 @@ Love resembles misty dream
 ===
 
 {오 라일락 꽃이 지는 날 goodbye}
-> {奧 拉依勒 谷次 字能 乃 goodbye}
+> {哦 拉依勒 高次 知能 拿 goodbye}
 ~ {o ra-il-lak kko-chi ji-neun nal goodbye}
 
 이런 결말이 어울려
-> 依朗 卻馬唎 我烏囉
+> 依鄰 嬌媽理 哦烏羅
 ~ i-reon gyeol-ma-ri eo-ul-lyeo
 
 안녕 꽃잎 같은 {안녕}
-> 晏孃 谷葉 格吞 {晏孃} (舞台左邊Uaena)
+> 晏孃 幹捏 加吞 {晏孃 (舞台左邊Uaena)}
 ~ an-nyeong kkon-nip ga-teun {an-nyeong}
 
 {하이얀 우리 봄날의 climax}
+> {哈依晏 (舞台右邊Uaena) 烏理 泵拿呢 climax}
 ~ {ha-i-yan u-ri bom-na-rui climax}
 
-{哈依吔} (舞台右邊Uaena) {胡唎 碰乃呢 climax}
-
 아 얼마나 기쁜 일이야 {(함성)}
-> 啊 愛嗎那 揭搬 依唎啊 {(歡呼)}
+> 阿 哦媽拿 機賓 依理呀 {(歡呼)}
 ~ a eol-ma-na gi-ppeun i-ri-ya {(歡呼)}
 
 ===
@@ -164,7 +163,7 @@ Love resembles misty dream
 Love resembles misty dream
 
 {뜬구름처럼}
-> {燉姑攣初浪}
+> {頓古冧初冧}
 ~ {tteun-gu-reum-cheo-reom}
 
 {Ooh, ooh}
@@ -172,53 +171,53 @@ Love resembles misty dream
 Love resembles misty dream
 
 {뜬구름처럼}
-> {燉姑攣初浪}
+> {頓古冧初冧}
 ~ {tteun-gu-reum-cheo-reom}
 
 ===
 
 너도 언젠가 날 잊게 될까
-> 挪都 安謝㗎 乃 熱嘅 踢㗎
+> 挪都 安珍加 拿 熱嘅 堆加
 ~ neo-do eon-jen-ga nal it-ge doel-kka
 
 지금 표정과 오늘의 향기도
-> 知金 破狀瓜 餓鄰呢 吔嘰都
+> 知金 飄狀瓜 哦奴呢 香機都
 ~ ji-geum pyo-jeong-gwa o-neu-rui hyang-gi-do
 
 단잠 사이에 스쳐간
-> 坦針 晒依耶 是初間
+> 單針 沙依誒 思初間
 ~ dan-jam sa-i-e seu-chyeo-gan
 
 봄날의 꿈처럼
-> 碰乃呢 觀初浪
+> 泵拿呢 金初冧
 ~ bom-na-rui kkum-cheo-reom
 
 ===
 
 {내 청춘은 아이유!}
-> {呢 蒼村鄰 阿依U!}
+> {呢 蒼處能 阿依U!}
 ~ {nae cheong-chu-neun a-i-yu!}
 
 ===
 
 {오 라일락 꽃이 지는 날 goodbye}
-> {奧 拉依勒 谷次 字能 乃 goodbye}
+> {哦 拉依勒 高次 知能 拿 goodbye}
 ~ {o ra-il-lak kko-chi ji-neun nal goodbye}
 
 너의 대답이 날 울려
-> 𤓓耶 爹答撇 乃 嗚羅
+> 挪誒 爹打比 拿 烏羅
 ~ neo-ui dae-da-bi nal ul-lyeo
 
 안녕 약속 같은 {안녕}
-> 晏孃 吔熟 格吞 {晏孃 (舞台左邊Uaena)}
+> 晏孃 約熟 加吞 {晏孃 (舞台左邊Uaena)}
 ~ an-nyeong yak-sok ga-teun {an-nyeong}
 
-{하이얀우리 봄날의 climax}
-> {哈依吔 (舞台右邊Uaena) 胡唎 碰乃呢 climax}
-~ {ha-i-ya-nu-ri bom-na-rui climax}
+{하이얀 우리 봄날의 climax}
+> {哈依晏 (舞台右邊Uaena) 烏理 泵拿呢 climax}
+~ {ha-i-yan u-ri bom-na-rui climax}
 
 아 얼마나 기쁜 일이야 {(함성)}
-> 啊 愛嗎那 揭搬 依唎啊 {(歡呼)}
+> 阿 哦媽拿 機賓 依理呀 {(歡呼)}
 ~ a eol-ma-na gi-ppeun i-ri-ya {(歡呼)}
 
 ===
@@ -228,7 +227,7 @@ Love resembles misty dream
 Love me only 'till this spring
 
 {봄바람처럼}
-> {碰怕攬初浪}
+> {泵巴攬初冧}
 ~ {bom-ba-ram-cheo-reom}
 
 {Ooh, ooh}
@@ -236,7 +235,7 @@ Love me only 'till this spring
 Love me only 'till this spring
 
 {봄바람처럼}
-> {碰怕攬初浪}
+> {泵巴攬初冧}
 ~ {bom-ba-ram-cheo-reom}
 
 {Ooh, ooh}
@@ -244,7 +243,7 @@ Love me only 'till this spring
 Love resembles misty dream
 
 {뜬구름처럼}
-> {燉姑攣初浪}
+> {頓古冧初冧}
 ~ {tteun-gu-reum-cheo-reom}
 
 {Ooh, ooh}
@@ -252,7 +251,7 @@ Love resembles misty dream
 Love resembles misty dream
 
 {뜬구름처럼}
-> {燉姑攣初浪}
+> {頓古冧初冧}
 ~ {tteun-gu-reum-cheo-reom}
 
 ===

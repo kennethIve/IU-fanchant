@@ -17,47 +17,47 @@ So are you happy now?
 Finally happy now? Yeah
 
 뭐 그대로야 난
-> 摸 決爹路吔 難
+> 摩 姑爹路也 難
 ~ mwo geu-dae-ro-ya nan
 
 다 잃어버린 것 같아
-> 太 依囉播鏈 角 嫁踢
+> 打 依羅波連 割 加他
 ~ da i-reo-beo-rin geot ga-ta
 
 ===
 
 모든 게 맘대로 왔다가 인사도 없이 떠나
-> 摸等 嘅 媽爹路 嘩大家 現沙都 惡詩 多娜
+> 模頓 嘅 慢爹路 挖打家 煙沙都 惡詩 多拿
 ~ mo-deun ge mam-dae-ro wat-da-ga in-sa-do eop-si tteo-na
 
 이대로는 무엇도 사랑하고 싶지 않아
-> 依爹路嗯 妹痾都 沙冷哈告 攝字 晏娜
-~ i-dae-ro-neun mu-eot-do sa-rang-ha-go sip-ji an-a
+> 依爹路能 舞惡都 沙朗哈高 攝知 阿拿
+~ i-dae-ro-neun mu-eot-do sa-rang-ha-go sip-ji a-na
 
 다 해질 대로 해져버린
-> 太 Hea字 爹路 Hea作波鏈
+> 打 Hea知 爹路 Hea左波連
 ~ da hae-jil dae-ro hae-jyeo-beo-rin
 
 기억 속을 여행해
-> 嘰惡 梳近 喲慶Hea
+> 機惡 蘇姑 喲亨Hea
 ~ gi-eok so-geul yeo-haeng-hae
 
 ===
 
 우리는 오렌지 태양 아래
-> 嗚鏈嗯 哦靚字 踢吔 阿呢
+> 烏理能 奧連知 太央 阿哩
 ~ u-ri-neun o-ren-ji tae-yang a-rae
 
 그림자 없이 함께 춤을 춰
-> 決鏈咋 惡詩 冚嘅 串問 錯
+> 姑林渣 惡詩 咸嘅 柱模 錯
 ~ geu-rim-ja eop-si ham-kke chu-meul chwo
 
 정해진 이별 따위는 없어
-> 藏Hea賤 依播 大We嗯 惡梳
+> 裝Hea煎 依表 打We能 惡疏
 ~ jeong-hae-jin i-byeol tta-wi-neun eop-seo
 
 아름다웠던 그 기억에서 만나
-> 阿林大喎檔 決 見惡嘅梳 媽娜
+> 阿冧打活頓 姑 機哦嘅疏 萬拿
 ~ a-reum-da-wot-deon geu gi-eo-ge-seo man-na
 
 Forever young
@@ -75,69 +75,69 @@ Forever we young
 ~ u-u-u u-u-u-u
 
 이런 악몽이라면 영영 깨지 않을게 (SUGA)
-> 依𤓓 呃矇依啦望 讓讓 嘅字 晏鄰嘅 (SUGA)
-~ i-reon ang-mong-i-ra-myeon yeong-yeong kkae-ji an-eul-ge (SUGA)
+> 依論 昂矇依啦面 讓讓 嘅知 阿奴嘅 (SUGA)
+~ i-reon ang-mong-i-ra-myeon yeong-yeong kkae-ji a-neul-ge (SUGA)
 
 ===
 
 섬, 그래 여긴 섬, 서로가 만든 작은 섬
-> 喪, 決呢 喲嘰喪, 傻佬家 媽等 炸嗯 喪
+> 森, 姑哩 喲堅 森, 疏路家 萬頓 渣根 森
 ~ seom, geu-rae yeo-gin seom, seo-ro-ga man-deun ja-geun seom
 
 예, 음 forever young 영원이란 말은 모래성
-> 嘢, 嗯forever young 讓喎鏈啦 馬鄰 摸呢喪
+> 夜, 嗯 forever young 讓喎尼蘭 麻論 模哩喪
 ~ ye, eum forever young yeong-wo-ni-ran ma-reun mo-rae-seong
 
 작별은 마치 재난문자 같지
-> 插播嗯 媽次 借娜門炸 價字
+> 窄表論 媽次 借難門渣 吉知
 ~ jak-byeo-reun ma-chi jae-nan-mun-ja gat-ji
 
 그리움과 같이 맞이하는 아침
-> 決鏈門瓜 價次 媽字哈嗯 阿潛
+> 姑理陰瓜 加次 媽知哈能 阿潛
 ~ geu-ri-um-gwa ga-chi ma-ji-ha-neun a-chim
 
 서로가 이 영겁을 지나
-> 傻佬家 依 讓角噴 字娜
+> 疏路家 依 讓哥布 知拿
 ~ seo-ro-ga i yeong-geo-beul ji-na
 
 꼭 이 섬에서 다시 만나
-> 谷 依 喪咩梳 太事 媽娜
+> 谷 依 疏咩疏 打詩 萬拿
 ~ kkok i seo-me-seo da-si man-na
 
 ===
 
 지나듯 날 위로하던 누구의 말대로 고작
-> 字娜等 難 We路哈當 嚕估誒 媽爹路 告拆
+> 知拿突 拿 We路哈頓 奴姑欸 媽爹路 高窄
 ~ ji-na-deut nal wi-ro-ha-deon nu-gu-ui mal-dae-ro go-jak
 
 한 뼘짜리 추억을 잊는 게 참 쉽지 않아
-> 慳 波炸鏈 絕惡根 依嗯 嘅 參 攝字 晏娜
-~ han ppyeom-jja-ri chu-eo-geul in-neun ge cham swip-ji an-a
+> 慳 邊渣理 柱哦姑 煙能 嘅 參 攝知 阿拿
+~ han ppyeom-jja-ri chu-eo-geul in-neun ge cham swip-ji a-na
 
 시간이 지나도 여전히
-> 時間鏈 字娜都 喲臟鏈
-~ si-ga-ni ji-na-do yeo-jeon-hi
+> 詩加尼 知拿都 喲左尼
+~ si-ga-ni ji-na-do yeo-jeo-ni
 
 날 붙드는 그 곳에
-> 難 賠特嗯 決 告捨
+> 拿 不嘟能 姑 高些
 ~ nal but-deu-neun geu go-se
 
 ===
 
 우리는 오렌지 태양 아래
-> 嗚鏈嗯 哦靚字 踢吔 阿呢
+> 烏理能 奧連知 太央 阿哩
 ~ u-ri-neun o-ren-ji tae-yang a-rae
 
 그림자 없이 함께 춤을 춰
-> 決鏈咋 惡詩 冚嘅 串問 錯
+> 姑林渣 惡詩 咸嘅 柱模 錯
 ~ geu-rim-ja eop-si ham-kke chu-meul chwo
 
 정해진 안녕 따위는 없어
-> 藏Hea賤 晏孃 大We嗯 惡傻
+> 裝Hea煎 晏娘 打We能 惡疏
 ~ jeong-hae-jin an-nyeong tta-wi-neun eop-seo
 
 아름다웠던 그 기억에서 만나
-> 阿林大喎檔 決 見惡嘅梳 媽娜
+> 阿冧打活頓 姑 機哦嘅疏 萬拿
 ~ a-reum-da-wot-deon geu gi-eo-ge-seo man-na
 
 forever young
@@ -145,20 +145,20 @@ forever young
 ===
 
 우리는 서로를 베고 누워
-> 嗚鏈嗯 傻佬能 劈告 嚕喎
+> 烏理能 疏路魯 啤高 奴喎
 ~ u-ri-neun seo-ro-reul be-go nu-wo
 
 슬프지 않은 이야기를 나눠
-> 嘶盤字 晏嗯 依吔見鄰 娜耐
-~ seul-peu-ji an-eun i-ya-gi-reul na-nwo
+> 斯普知 阿能 依也機魯 拿挪
+~ seul-peu-ji a-neun i-ya-gi-reul na-nwo
 
 우울한 결말 따위는 없어
-> 嗚嗚狠 強馬 大We 惡傻
+> 烏烏慳 居麻 打We能 惡疏
 ~ u-ul-han gyeol-mal tta-wi-neun eop-seo
 
 난 영원히 널 이 기억에서 만나
-> 難 讓喎鏈 耐 依 虔惡嘅梳 媽娜
-~ nan yeong-won-hi neol i gi-eo-ge-seo man-na
+> 難 讓喎尼 挪 依 機哦嘅疏 萬拿
+~ nan yeong-wo-ni neol i gi-eo-ge-seo man-na
 
 {Forever young}
 
@@ -175,5 +175,5 @@ Forever we young
 ~ u-u-u u-u-u-u
 
 이런 악몽이라면 영영 깨지 않을게
-> 依𤓓 呃矇依啦望 讓讓 嘅字 晏鄰嘅
-~ i-reon ang-mong-i-ra-myeon yeong-yeong kkae-ji an-eul-ge
+> 依論 昂矇依啦面 讓讓 嘅知 阿奴嘅
+~ i-reon ang-mong-i-ra-myeon yeong-yeong kkae-ji a-neul-ge

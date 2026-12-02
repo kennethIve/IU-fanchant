@@ -13,71 +13,71 @@ note: HEREH 巡演代表應援曲！留意「아이유의! 관객이 될게」�
 ---
 
 사소한 틈새의 one milli
-> 沙掃坑 氹卸野 one milli
+> 沙蘇慳 氹些欸 one milli
 ~ sa-so-han teum-sae-ui one milli
 
 그게 널 다르게 만들지
-> 決記 囉 大路嘅 慢脫致
+> 姑嘅 挪 打魯嘅 萬嘟知
 ~ geu-ge neol da-reu-ge man-deul-ji
 
 {잔뜩 찡그려 웃는 버릇이나}
-> {爭讀 煎決蘿 胡聯 博勞善那}
+> {讚得 正姑羅 換能 波魯詩拿}
 ~ {jan-tteuk jjing-geu-ryeo un-neun beo-reu-si-na}
 
 {자주 고르는 단어 하나하나}
-> {渣住 戈鄰門 丹哦 哈拿慳啊}
+> {渣住 高魯能 打挪 哈拿哈拿}
 ~ {ja-ju go-reu-neun da-neo ha-na-ha-na}
 
 ===
 
 모두 바라보게 만들어
-> 摩嘟 怕啦破嘅 慢脫烙
+> 模嘟 巴啦保嘅 萬嘟羅
 ~ mo-du ba-ra-bo-ge man-deu-reo
 
 널 숨기지 마 Don't be silly
-> 耐 Zoom嘰芝 麻 Don't be silly
+> 挪 森機知 麻 Don't be silly
 ~ neol sum-gi-ji ma Don't be silly
 
 {때때로 넌 자신 없어 하지만}
-> {爹爹路 羅 茶仙 哦傻 瑕自晚}
+> {爹爹路 論 渣仙 惡疏 哈知萬}
 ~ {ttae-ttae-ro neon ja-sin eop-seo ha-ji-man}
 
 {그 수줍음조차 그저 좋아 난}
-> {決 薯廚蒲做叉 決座 嘈丫 喇}
+> {姑 蘇住泵早叉 姑左 早阿 難}
 ~ {geu su-ju-beum-jo-cha geu-jeo jo-a nan}
 
 ===
 
 흐리거나, 시리도록 맑을
-> 幸連戈啦 時連多碌 賣近
+> 許理哥拿, 詩理都碌 麻姑
 ~ heu-ri-geo-na, si-ri-do-rok mal-geul
 
 {(손에 닿거나, 아득히 멀어질)}
-> {(桑呢 得過啦， 啊嘟key 摩羅唧)}
+> {(蘇呢 打佢拿, 阿嘟Key 磨羅知)}
 ~ {(so-ne da-keo-na, a-deu-ki meo-reo-jil)}
 
 네 모든 날들의 어느 열렬한
-> 呢 摩噸 啦脫呢 屙攣 喲睿喊
+> 呢 模頓 拿嘟哩 哦奴 喲羅慳
 ~ ne mo-deun nal-deu-rui eo-neu yeol-lyeol-han
 
 [00:47] {(아이유의!)}
-> {(阿依U誒!)}
+> {(阿依U欸!)}
 ~ {(a-i-yu-ui!)}
 
 {관객이 될게}
-> {裙嘅嘰 踢嘅}
+> {關嘅機 隊嘅}
 ~ {gwan-gae-gi doel-ge}
 
 ===
 
 난 나의 너를 믿어
-> 躝 啦嘢 囉爐咪哆
+> 難 拿欸 挪魯 美多
 ~ nan na-ui neo-reul mi-deo
 
 You're stunning, so stunning
 
 {Go on} 이 느낌 이어가 {(아이유!)}
-> {Go on} 而 鄰儉 姨唷家 {(阿依U!)}
+> {Go on} 依 奴兼 依哦加 {(阿依U!)}
 ~ {Go on} i neu-kkim i-eo-ga {(a-i-yu!)}
 
 ===
@@ -85,11 +85,11 @@ You're stunning, so stunning
 {Ballad, Disco, Hip-Hop}
 
 상관없어 너 끌리는 대로 해
-> 散關哦傻 羅 結鏈攣 爹路 hea
+> 生瓜納疏 挪 姑理能 爹路 Hea
 ~ sang-gwa-neop-seo neo kkeul-li-neun dae-ro hae
 
 좋아 그건 또 그대로
-> 嘈牙 決趕 墮 決爹囉
+> 早阿 姑乾 都 姑爹路
 ~ jo-a geu-geon tto geu-dae-ro
 
 {I'm stanning, just stanning}
@@ -99,7 +99,7 @@ You, I trust ~~my you~~
 [01:16] {I U}
 
 가, 너만의 승리를 이뤄
-> 駕，羅盲誒 先連鄰 姨囉
+> 加, 挪麻呢 升尼魯 依羅
 ~ ga, neo-ma-nui seung-ni-reul i-rwo
 
 I'm stanning, just stanning you
@@ -107,69 +107,69 @@ I'm stanning, just stanning you
 ===
 
 [01:15] {(영원히! 유애나!)}
-> {(雍旺連! 雨誒娜!)}
-~ {(yeong-won-hi! yu-ae-na!)}
+> {(讓喎尼! U欸拿!)}
+~ {(yeong-wo-ni! yu-ae-na!)}
 
 ===
 
 오늘도 스치듯 그 말이
-> 噢鄰都 嘶此嘟 決馬鏈
+> 奧奴都 斯次突 姑 麻理
 ~ o-neul-do seu-chi-deut geu ma-ri
 
 날 쉬게 하는 걸 아는지
-> 難 恕嘅 哈嗯 戈 亞嗯知
+> 拿 需嘅 哈能 哥 阿能知
 ~ nal swi-ge ha-neun geol a-neun-ji
 
 {스르르 기분 좋은 웃음이 나}
-> {嘶鄰鄰 key搬 初銀 壺沈而 那}
+> {斯魯魯 機本 早恩 烏斯美 拿}
 ~ {seu-reu-reu gi-bun jo-eun u-seu-mi na}
 
 {또 어떻게든 파고들어 와 넌}
-> {多 哦墮嘅登 爬稿脫羅 娃 烙}
+> {都 哦多茄頓 怕高嘟羅 娃 論}
 ~ {tto eo-tteo-ke-deun pa-go-deu-reo wa neon}
 
 ===
 
 어둡거나, 눈부시게 밝을
-> 哦TWO戈那 亂蒲時嘅 爬近
+> 哦篤哥拿, 暖布詩嘅 巴姑
 ~ eo-dup-geo-na, nun-bu-si-ge bal-geul
 
 {(소란하거나, 아득히 고요할)}
-> {(所懶蛤戈那 亞嘟key 高喲喺)}
+> {(蘇蘭哈哥拿, 阿嘟Key 高喲哈)}
 ~ {(so-ran-ha-geo-na, a-deu-ki go-yo-hal)}
 
 그 모든 날들의 어느 열렬한
-> 哥 摩噸 難脫呢 屙攣 喲睿喊
+> 姑 模頓 拿嘟哩 哦奴 喲羅慳
 ~ geu mo-deun nal-deu-rui eo-neu yeol-lyeol-han
 
 {(아이유의!)}
-> {(阿依U誒!)}
+> {(阿依U欸!)}
 ~ {(a-i-yu-ui!)}
 
 {관객이 될게 (함성)}
-> {裙嘅嘰 踢嘅 (歡呼)}
+> {關嘅機 隊嘅 (歡呼)}
 ~ {gwan-gae-gi doel-ge (歡呼)}
 
 ===
 
 난 나의 너를 믿어
-> 難 啦嘢 囉爐me哆
+> 難 拿欸 挪魯 美多
 ~ nan na-ui neo-reul mi-deo
 
 You're stunning, so stunning
 
 {Go on} 이 느낌 이어가 {(아이유!)}
-> {Go on} 而 鄰儉 姨唷家 {(阿依U!)}
+> {Go on} 依 奴兼 依哦加 {(阿依U!)}
 ~ {Go on} i neu-kkim i-eo-ga {(a-i-yu!)}
 
 {Ballad, Disco, Hip-Hop}
 
 상관없어 너 끌리는 대로 해
-> 散關哦傻 羅 結鏈攣 爹路 hea
+> 生瓜納疏 挪 姑理能 爹路 Hea
 ~ sang-gwa-neop-seo neo kkeul-li-neun dae-ro hae
 
 Oh 좋아 그건 또 그대로
-> oh 嘈牙 決趕 墮 決爹囉
+> Oh 早阿 姑乾 都 姑爹路
 ~ Oh jo-a geu-geon tto geu-dae-ro
 
 {I'm stanning, just stanning you}
@@ -177,23 +177,23 @@ Oh 좋아 그건 또 그대로
 ===
 
 막이 오르는 순간
-> 媽揭 俄聯嗯 孫間
+> 媽機 奧魯能 孫間
 ~ ma-gi o-reu-neun sun-gan
 
 조금 철이 없길 바라
-> 觸吟 初兒 哦叫 趴喇
+> 早金 初理 惡機 巴啦
 ~ jo-geum cheo-ri eop-gil ba-ra
 
 놀아 어린아이처럼
-> 囉拿 哦年拿姨初朗
+> 奴啦 哦理拿依初冧
 ~ no-ra eo-ri-na-i-cheo-reom
 
 다 숨죽인 무대 한가운데에서
-> 譚 孫住見 霉爹 慳 嫁煥爹夜傻
+> 打 森住堅 舞爹 慳加換爹欸疏
 ~ da sum-ju-gin mu-dae han-ga-un-de-e-seo
 
 그저 넌 너답게 웃어줘, 날아줘
-> 決坐 耐 囉搭嘅 胡傻座, 拿啦左
+> 姑左 論 挪搭嘅 烏疏左, 拿啦左
 ~ geu-jeo neon neo-dap-ge u-seo-jwo, na-ra-jwo
 
 {(함성)}
@@ -202,24 +202,23 @@ Oh 좋아 그건 또 그대로
 ===
 
 넌 너의 나를 믿어
-> 耐 囉嘢 啦鄰 咪哆
+> 論 挪欸 拿魯 美多
 ~ neon neo-ui na-reul mi-deo
 
-You're stunning so stunning
-> You're stunning, so stunning
+You're stunning, so stunning
 
 {Go on} 노래를 이어가 {(아이유!)}
-> {Go on} 囉呢鄰 姨唷架 {(阿依U!)}
+> {Go on} 奴哩魯 依哦加 {(阿依U!)}
 ~ {Go on} no-rae-reul i-eo-ga {(a-i-yu!)}
 
 {Country, Classic, Lo-Fi}
 
 상관없어 너 끌리는 대로 해
-> 散關哦傻 羅 結鏈攣 爹路 hea
+> 生瓜納疏 挪 姑理能 爹路 Hea
 ~ sang-gwa-neop-seo neo kkeul-li-neun dae-ro hae
 
 Oh 좋아 그건 또 그대로
-> oh 嘈牙 決趕 墮 決爹囉
+> Oh 早阿 姑乾 都 姑爹路
 ~ Oh jo-a geu-geon tto geu-dae-ro
 
 {I'm stanning, just stanning}
@@ -229,7 +228,7 @@ You, I trust ~~my you~~
 [03:10] {I U}
 
 가, 너만의 승리를 이뤄
-> 駕，羅盲誒 先連鄰 姨囉
+> 加, 挪麻呢 升尼魯 依羅
 ~ ga, neo-ma-nui seung-ni-reul i-rwo
 
 {I'm stanning, just stanning} ~~you~~

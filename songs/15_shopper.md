@@ -16,11 +16,11 @@ note: 大量英文和應句及副歌 Let's go haul / (아이유!) / (우리가 �
 > {(歡呼)}
 
 아직도 난
-> 阿折多 難
+> 阿職都 難
 ~ a-jik-do nan
 
 더 가지고 싶어
-> 拖卡之歌 攝破
+> 多加知高 詩破
 ~ deo ga-ji-go si-peo
 
 {(Yeah I want more}
@@ -29,12 +29,12 @@ note: 大量英文和應句及副歌 Let's go haul / (아이유!) / (우리가 �
 ===
 
 설레는 게
-> 腮靚亂 嘅
+> 梳呢能 嘅
 ~ seol-le-neun ge
 
 이렇게나 많은 걸
-> 依碌茄那 曼論 改
-~ i-reo-ke-na man-eun geol
+> 依羅茄拿 媽能 哥
+~ i-reo-ke-na ma-neun geol
 
 {(Oh I want all}
 {I must have all, all)}
@@ -42,11 +42,11 @@ note: 大量英文和應句及副歌 Let's go haul / (아이유!) / (우리가 �
 ===
 
 저녁 일곱시
-> 創育 依局時
+> 左弱 依急時
 ~ jeo-nyeok il-gop-si
 
 노을의 팔레트
-> 撈戶呢 palette
+> 奴烏呢 怕呢吐
 ~ no-eu-rui pal-le-teu
 
 {(I need it, course}
@@ -55,11 +55,11 @@ note: 大量英文和應句及副歌 Let's go haul / (아이유!) / (우리가 �
 ===
 
 가슴 터질 듯
-> 卡深 拖字 段
+> 家深 拖知 突
 ~ ga-seum teo-jil deut
 
 내 이름을 외치는 목소리 {(아이유!)}
-> 呢 依攣問 為黐聯 木梳唎 {(啊依U!)}
+> 呢 依理舞 為痴能 木梳理 {(阿依U!)}
 ~ nae i-reu-meul oe-chi-neun mok-so-ri {(a-i-yu!)}
 
 (Oh it's so worth
@@ -68,11 +68,11 @@ It's more than what what)
 ===
 
 빼곡히 적은 {wish list}
-> 啤谷茄 作巾 {wish list}
+> 啤高奇 左根 {wish list}
 ~ ppae-go-ki jeo-geun {wish list}
 
 빠짐없이 가질 때까지
-> 霸佔莫匙 卡寺 嗲家字
+> 霸佔鴨思 加知 爹加知
 ~ ppa-ji-meop-si ga-jil ttae-kka-ji
 
 (Take what you want
@@ -81,11 +81,11 @@ No matter who calls you a freak)
 ===
 
 설명할 필요 {없어}
-> 粹命係 撇唷 {惡傻}
+> 梳明哈 皮喲 {鴨梳}
 ~ seol-myeong-hal pi-ryo {eop-seo}
 
 나 그때와는 다른 걸 {원해, 원해}
-> 那 決嗲嘩亂 他亂 改 {旺呢, 旺呢}
+> 拿 古爹蛙能 打鄰 哥 {換Hea, 換Hea}
 ~ na geu-ttae-wa-neun da-reun geol {won-hae, won-hae}
 
 ===
@@ -93,17 +93,17 @@ No matter who calls you a freak)
 {Let's go haul}
 
 더 미어터질 만큼 다 채워
-> 拖 面唷拖字 慢襟 他 車喎
+> 多 美哦拖知 慢襟 打 車喎
 ~ deo mi-eo-teo-jil man-keum da chae-wo
 
 [01:10]{(아이유!)}
-> {(啊依U!)}
+> {(阿依U!)}
 ~ {(a-i-yu!)}
 
 {Look around}
 
 시간은 짧아 더 빨리 가져
-> 時間能 齋霸 多拜唎 卡座
+> 思加能 齋巴 多 巴理 加左
 ~ si-ga-neun jjal-ba deo ppal-li ga-jyeo
 
 ===
@@ -116,23 +116,23 @@ No matter who calls you a freak)
 {Go Make your own}
 
 가지러 태어난 것처럼
-> 卡之路 踢痾難 割初浪
+> 加知羅 太哦難 割初冧
 ~ ga-ji-reo tae-eo-nan geot-cheo-reom
 
 이 샵은 문 닫지 않아 늘, 영원히
-> 以 殺賓 門 塔之 眼喇 論, 雍旺連
-~ i sya-beun mun dat-ji an-a neul, yeong-won-hi
+> 依 沙賓 門 達知 阿拿 奴, 雍換希
+~ i sya-beun mun dat-ji a-na neul, yeong-won-hi
 
 ===
 
 {(우리가 가질게 아!이!유!)}
-> {(烏唎加 卡之嘅 啊!依!U!)}
+> {(烏理加 加知嘅 阿!依!U!)}
 ~ {(u-ri-ga ga-jil-ge a!i!yu!)}
 
 ===
 
 마지막 소절 숨의 첫모금
-> 媽之擘 梳再 輸咩 錯莫柑
+> 媽知擘 梳左 蘇咩 親摸金
 ~ ma-ji-mak so-jeol su-mui cheon-mo-geum
 
 {(It's time to show}
@@ -141,11 +141,11 @@ No matter who calls you a freak)
 ===
 
 승리를 앞둔
-> 輸唎嘍 鴨頓
+> 升尼鄰 鴨頓
 ~ seung-ni-reul ap-dun
 
 마음이 달릴 때 내는 소리
-> 媽暗咪 打咧 嗲 靚嗯 梳唎
+> 媽烏美 打理 爹 呢能 梳理
 ~ ma-eu-mi dal-lil ttae nae-neun so-ri
 
 {(It's time to go}
@@ -154,11 +154,11 @@ No matter who calls you a freak)
 ===
 
 내게는 없어 {plan B}
-> 呢嘅嗯 惡傻 {plan B}
+> 呢嘅能 鴨梳 {plan B}
 ~ nae-ge-neun eop-seo {plan B}
 
 모조리 내 것이 될 때까지
-> 木祝唎 呢 割思 唾 嗲家之
+> 摸早理 呢 哥思 堆 爹加知
 ~ mo-jo-ri nae geo-si doel ttae-kka-ji
 
 (Take what you want
@@ -167,11 +167,11 @@ No matter who puts down your greed)
 ===
 
 적당히로는 {안돼}
-> 錯當牽路嗯 {眼唾欸}
+> 作當希羅能 {晏爹}
 ~ jeok-dang-hi-ro-neun {an-dwae}
 
 난 훨씬 더 대담한 걸 {원해, 원해}
-> 懶 劃先 拖 踢但限 改 {旺呢, 旺呢}
+> 難 和先 多 爹膽慳 哥 {換Hea, 換Hea}
 ~ nan hwol-ssin deo dae-dam-han geol {won-hae, won-hae}
 
 ===
@@ -181,31 +181,31 @@ No matter who puts down your greed)
 ~ {Let's go haul (歡呼)}
 
 더 미어터질 만큼 다 채워 {(아이유!)}
-> 拖 面唷拖字 慢襟 他 車喎 {(啊!依!U!)}
+> 多 美哦拖知 慢襟 打 車喎 {(阿依U!)}
 ~ deo mi-eo-teo-jil man-keum da chae-wo {(a-i-yu!)}
 
 {Look around (함성)}
-> {Look around} {(歡呼)}
+> {Look around (歡呼)}
 ~ {Look around (歡呼)}
 
 시간은 짧아 더 빨리 가져
-> 時間能 齋霸 多拜唎 卡座
+> 思加能 齋巴 多 巴理 加左
 ~ si-ga-neun jjal-ba deo ppal-li ga-jyeo
 
 이 샵은 문 닫지 않아, {봐}
-> 以 殺賓 門 塔之 眼喇, {怕}
-~ i sya-beun mun dat-ji an-a, {bwa}
+> 依 沙賓 門 達知 阿拿, {巴}
+~ i sya-beun mun dat-ji a-na, {bwa}
 
 ===
 
 필요 없는 건 없어
-> 撇唷 惡嗯 幹 惡傻
+> 皮喲 暗能 幹 鴨梳
 ~ pi-ryo eom-neun geon eop-seo
 
 for ma {Victory}, even your {jealousy}
 
 나 이제껏 모르던 세상을 욕심 내볼래 {(함성)}
-> 那 以這個 木鄰當 寫生鄰 欲仙 呢波呢 {(歡呼)}
+> 拿 依姐割 摸嚕頓 些生烏 欲深 呢波呢 {(歡呼)}
 ~ na i-je-kkeot mo-reu-deon se-sang-eul yok-sim nae-bol-lae {(歡呼)}
 
 ===
@@ -213,14 +213,14 @@ for ma {Victory}, even your {jealousy}
 {Let's go haul}
 
 더 미어터질 만큼 다 채워 {(아이유!)}
-> 拖 面唷拖字 慢襟 他 車喎 {(啊!依!U!)}
+> 多 美哦拖知 慢襟 打 車喎 {(阿依U!)}
 ~ deo mi-eo-teo-jil man-keum da chae-wo {(a-i-yu!)}
 
 {Look around} {(함성)}
-> {Look around (歡呼)}
+> {Look around} {(歡呼)}
 
 시간은 짧아 더 빨리 가져
-> 時間能 齋霸 多 拜唎 卡座
+> 思加能 齋巴 多 巴理 加左
 ~ si-ga-neun jjal-ba deo ppal-li ga-jyeo
 
 ===
@@ -233,13 +233,13 @@ for ma {Victory}, even your {jealousy}
 {Go Make your own}
 
 가지러 태어난 것처럼 {(다 가져!)}
-> 卡之路 踢痾難 割初浪 {(他 卡座!)}
+> 加知羅 太哦難 割初冧 {(打 加左!)}
 ~ ga-ji-reo tae-eo-nan geot-cheo-reom {(da ga-jyeo!)}
 
 이 샵은 문 닫지 않아 늘, 영원히
-> 以 殺賓 門 塔之 眼喇 論, 雍旺連
-~ i sya-beun mun dat-ji an-a neul, yeong-won-hi
+> 依 沙賓 門 達知 阿拿 奴, 雍換希
+~ i sya-beun mun dat-ji a-na neul, yeong-won-hi
 
 {(아!이!유!) (함성)}
-> {(啊!依!U!) (歡呼)}
+> {(阿!依!U!) (歡呼)}
 ~ {(a!i!yu!) (歡呼)}

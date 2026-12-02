@@ -15,15 +15,15 @@ note: 波浪呼吸節奏應援「어어어 푸푸푸 또 / 허허허 우우우�
 I'm such a good surfer
 
 가라앉지 않기
-> 卡啦阿字 奀嘰
+> 加啦晏知 晏奇
 ~ ga-ra-an-ji an-ki
 
 비틀 비 비틀 거리다가 풍덩 uh
-> 撇脫 撇 撇脫 哥連打家 賠當 uh
+> 比兔 比 比兔 哥理打加 碰當 uh
 ~ bi-teul bi bi-teul geo-ri-da-ga pung-deong uh
 
 빠지더라도 구명복 따윈 졸업
-> 怕字托啦都 估望僕 打Win 搓囉
+> 巴知多啦都 古明僕 打Win 早立
 ~ ppa-ji-deo-ra-do gu-myeong-bok tta-win jo-reop
 
 ===
@@ -31,91 +31,91 @@ I'm such a good surfer
 I'm such a good surfer
 
 휩쓸리지 않기
-> Hip事鏈字 奀嘰
+> Hip思理知 晏奇
 ~ hwip-sseul-li-ji an-ki
 
 울렁 우 울렁 거리다가 throw up
-> 嗚囉 嗚 嗚囉 哥鏈打家throw up
+> 烏朗 烏 烏朗 哥理打加 throw up
 ~ ul-leong u ul-leong geo-ri-da-ga throw up
 
 게워내더라도 지는 건 난 못 참아
-> 嘅喎呢多啦都 字嗯 乾 難 木 揸媽
+> 嘅喎呢多啦都 知能 幹 難 沒 差媽
 ~ ge-wo-nae-deo-ra-do ji-neun geon nan mot cha-ma
 
 제일 높은 파도
-> 姐姨 陸潑 怕都
+> 姐依 奴噴 怕都
 ~ je-il no-peun pa-do
 
 올라타타 라차차우아
-> 哦啦他他 啦拆拆嗚阿
+> 哦啦他他 啦叉叉烏阿
 ~ ol-la-ta-ta ra-cha-cha-u-a
 
 해일과 함께 사라질 타이밍
-> Hea姨瓜 冚嘅 沙啦字 他依銘
+> Hea依瓜 含嘅 沙啦知 他依明
 ~ hae-il-gwa ham-kke sa-ra-jil ta-i-ming
 
 그건 내가 골라
-> 決幹 呢家 告啦
+> 古幹 呢加 古啦
 ~ geu-geon nae-ga gol-la
 
 무슨 소리 겁이 나기는, 재밌지 뭐
-> 妹申 梳鏈 哥邊 娜嘰嗯, 車咪字 摸
+> 舞身 梳理 哥比 拿機能, 姐滅知 摸
 ~ mu-seun so-ri geo-bi na-gi-neun, jae-mit-ji mwo
 
 ===
 
 {어어어 푸푸푸 또}
-> {哦哦哦 潑潑潑 到}
+> {哦哦哦 鋪鋪鋪 都}
 ~ {eo-eo-eo pu-pu-pu tto}
 
 {허허허 우우우적}
-> {呵呵呵 嗚嗚嗚 Chock}
+> {呵呵呵 烏烏烏作}
 ~ {heo-heo-heo u-u-u-jeok}
 
 {거거거 리더던 시}
-> {角角角 呢多當 事}
+> {哥哥哥 理多頓 思}
 ~ {geo-geo-geo ri-deo-deon si}
 
 {저저절 나라면}
-> {作作作 娜啦望}
+> {左左左 拿啦綿}
 ~ {jeo-jeo-jeol na-ra-myeon}
 
 {워어언 이 사람아}
-> {喎哦哦 依 沙冧媽}
+> {喎哦安 依 沙啦媽}
 ~ {wo-eo-eon i sa-ra-ma}
 
 {언제적 얘길 꺼내나}
-> {哦姐作 誒嘰 各呢娜}
+> {安姐作 耶機 哥呢拿}
 ~ {eon-je-jeok yae-gil kkeo-nae-na}
 
 {보란듯이 헤엄치기 처첨버벙}
-> {婆爛特事 Hea哦痴見 錯錯播駁}
+> {波蘭都思 Hea暗痴機 初參波邦}
 ~ {bo-ran-deu-si he-eom-chi-gi cheo-cheom-beo-beong}
 
 ===
 
 {저저적 셔셔셔 또}
-> {作作作 嗦嗦嗦 到}
+> {左左作 梳梳梳 都}
 ~ {jeo-jeo-jeok syeo-syeo-syeo tto}
 
 {저저적 셔셔셔}
-> {作作作 嗦嗦嗦}
+> {左左作 梳梳梳}
 ~ {jeo-jeo-jeok syeo-syeo-syeo}
 
 {거거겁 없이 몸을 더더던 져져져}
-> {角角角 惡詩 望問 度度度 鑿鑿鑿}
+> {哥哥急 鴨思 摸舞 多多頓 左左左}
 ~ {geo-geo-geop eop-si mo-meul deo-deo-deon jyeo-jyeo-jyeo}
 
 {워어언 이 사람아}
-> {喎哦哦 依 沙冧媽}
+> {喎哦安 依 沙啦媽}
 ~ {wo-eo-eon i sa-ra-ma}
 
 {뭘 그렇게나 놀래나}
-> {摸 決落嘅娜 囉呢啦}
+> {摸 古羅茄拿 奴呢拿}
 ~ {mwol geu-reo-ke-na nol-lae-na}
 
 {더 재밌는 걸 보여줄게}
-> {托 姐咪嗯 哥 播喲豬嘅}
+> {多 姐綿能 哥 波喲豬嘅}
 ~ {deo jae-min-neun geol bo-yeo-jul-ge}
 
 {When the wave has come}
@@ -125,15 +125,15 @@ I'm such a good surfer
 I'm a bubble maker
 
 잔잔한 바다를
-> 撐撐下 趴大鄰
+> 讚讚慳 巴打鄰
 ~ jan-jan-han ba-da-reul
 
 지긋 지 지긋 괴롭히는 villain uh
-> 字決 字 字決 揭路撇嗯 villain uh
+> 知吉 知 知吉 貴羅皮能 villain uh
 ~ ji-geut ji ji-geut goe-ro-pi-neun villain uh
 
 나이를 먹어도 이 버릇 남 못 줘 난
-> 娜姨能 摸哥都 姨 婆鄰 男 木 左 娜
+> 拿依鄰 摸哥都 依 波律 南 沒 左 難
 ~ na-i-reul meo-geo-do i beo-reut nam mot jwo nan
 
 ===
@@ -141,103 +141,103 @@ I'm a bubble maker
 I'm a bubble maker
 
 이제 이쯤이야
-> 姨姐 姨摺咪吔
+> 依姐 依豬美呀
 ~ i-je i-jjeu-mi-ya
 
 출렁 추 출렁 멀미도 suck it up
-> 絕浪 絕 絕浪 望鏈都 suck it up
+> 處朗 處 處朗 摸美都 suck it up
 ~ chul-leong chu chul-leong meol-mi-do suck it up
 
 물 먹이더라도 이곳을 난 못 떠나
-> 妹 望嘰托啦都 姨谷撕 娜 木 多啦
+> 舞 摸機多啦都 依古思 難 沒 多拿
 ~ mul meo-gi-deo-ra-do i-go-seul nan mot tteo-na
 
 ===
 
 제일 높은 파도
-> 姐姨 陸潑 怕都
+> 姐依 奴噴 怕都
 ~ je-il no-peun pa-do
 
 올라타타 라차차우아
-> 哦啦他他 啦拆拆嗚阿
+> 哦啦他他 啦叉叉烏阿
 ~ ol-la-ta-ta ra-cha-cha-u-a
 
 너울과 함께 부서질 타이밍
-> 內嗚瓜 冚嘅 賠梳字 他依銘
+> 挪烏瓜 含嘅 布梳知 他依明
 ~ neo-ul-gwa ham-kke bu-seo-jil ta-i-ming
 
 그건 내가 골라
-> 決幹 呢家 告啦
+> 古幹 呢加 古啦
 ~ geu-geon nae-ga gol-la
 
 무슨 소리 겁이 나기는, 재밌지 뭐
-> 妹申 梳鏈 哥邊 娜嘰嗯, 車咪字 摸
+> 舞身 梳理 哥比 拿機能, 姐滅知 摸
 ~ mu-seun so-ri geo-bi na-gi-neun, jae-mit-ji mwo
 
 ===
 
 {어어어 푸푸푸 또}
-> {哦哦哦 潑潑潑 到}
+> {哦哦哦 鋪鋪鋪 都}
 ~ {eo-eo-eo pu-pu-pu tto}
 
 {허허허 우우우적}
-> {呵呵呵 嗚嗚嗚 Chock}
+> {呵呵呵 烏烏烏作}
 ~ {heo-heo-heo u-u-u-jeok}
 
 {거거거 리더던 시}
-> {角角角 呢多當 事}
+> {哥哥哥 理多頓 思}
 ~ {geo-geo-geo ri-deo-deon si}
 
 {저저절 나라면}
-> {作作作 娜啦望}
+> {左左左 拿啦綿}
 ~ {jeo-jeo-jeol na-ra-myeon}
 
 {워어언 이 사람아}
-> {喎哦哦 依 沙冧媽}
+> {喎哦安 依 沙啦媽}
 ~ {wo-eo-eon i sa-ra-ma}
 
 {언제적 얘길 꺼내나}
-> {哦姐作 誒嘰 各呢娜}
+> {安姐作 耶機 哥呢拿}
 ~ {eon-je-jeok yae-gil kkeo-nae-na}
 
 {맨몸으로 헤엄치기 처첨버벙}
-> {命毛咪囉 Hea哦痴嘰 作狀播駁}
+> {慢摸舞羅 Hea暗痴機 初參波邦}
 ~ {maen-mo-meu-ro he-eom-chi-gi cheo-cheom-beo-beong}
 
 ===
 
 어 또 보네 다음에
-> 哦 都 播呢 撻嗯咩
+> 哦 都 波呢 打烏咩
 ~ eo tto bo-ne da-eu-me
 
 다시 만날 때까지
-> 撻事 孟難 嗲家字
+> 打思 慢拿 爹加知
 ~ da-si man-nal ttae-kka-ji
 
 부디 행운을 빌어
-> 賠跌 慶嗚嗯 撇囉
+> 布啲 慶烏奴 比羅
 ~ bu-di haeng-u-neul bi-reo
 
 지겹게 보자고
-> 字角嘅 播炸高
+> 知劫嘅 波渣高
 ~ ji-gyeop-ge bo-ja-go
 
 ===
 
 슬 가볼게 나 먼저
-> 嘶 家播嘅 娜 望作
+> 思 加波嘅 拿 問左
 ~ seul ga-bol-ge na meon-jeo
 
 저기 물마루에
-> 作嘰 妹啦嚕誒
+> 左機 舞媽嚕誒
 ~ jeo-gi mul-ma-ru-e
 
 원 이 사람 참 뭘 그렇게나 놀래나
-> 喎 鏈 沙籃 噆 摸 決囉嘅娜 𤓓呢娜
+> 換 依 沙攬 參 摸 古羅茄拿 奴呢拿
 ~ won i sa-ram cham mwol geu-reo-ke-na nol-lae-na
 
 더 재밌는 걸 보여줄게
-> 托 扯咪嗯 哥 播喲豬嘅
+> 多 姐綿能 哥 波喲豬嘅
 ~ deo jae-min-neun geol bo-yeo-jul-ge
 
 When the wave has come
@@ -245,27 +245,27 @@ When the wave has come
 ===
 
 {저저적 셔셔셔 또}
-> {作作作 嗦嗦嗦 到}
+> {左左作 梳梳梳 都}
 ~ {jeo-jeo-jeok syeo-syeo-syeo tto}
 
 {저저적 셔셔셔}
-> {作作作 嗦嗦嗦}
+> {左左作 梳梳梳}
 ~ {jeo-jeo-jeok syeo-syeo-syeo}
 
 {거거겁 없이 몸을 더더던 져져져}
-> {角角角 惡詩 望問 度度度 鑿鑿鑿}
+> {哥哥急 鴨思 摸舞 多多頓 左左左}
 ~ {geo-geo-geop eop-si mo-meul deo-deo-deon jyeo-jyeo-jyeo}
 
 {워어언 이 사람아}
-> {喎哦哦 依 沙冧媽}
+> {喎哦安 依 沙啦媽}
 ~ {wo-eo-eon i sa-ra-ma}
 
 {뭘 그렇게나 보채나}
-> {摸 決落嘅娜 播車娜}
+> {摸 古羅茄拿 波車拿}
 ~ {mwol geu-reo-ke-na bo-chae-na}
 
 {거품처럼 사라질게}
-> {哥潑搓囉 沙啦字嘅}
+> {哥碰初冧 沙啦知嘅}
 ~ {geo-pum-cheo-reom sa-ra-jil-ge}
 
 {When the time has come}

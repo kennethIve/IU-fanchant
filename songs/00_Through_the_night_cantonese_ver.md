@@ -33,7 +33,7 @@ note: 香港場特別獻唱廣東話版，附上粵語拼音方便全場溫柔�
 ~ zoi3 man5 nei5 cin1 pin3 haa4 soeng2 leoi5
 
 乘著 這晚風 魂遊太虛
-~ sing4 zoek6 ze5 maan5 fung1 wan4 jau4 taai3 heoi1
+~ sing4 zoek6 ze2 maan5 fung1 wan4 jau4 taai3 heoi1
 
 尋找多溫柔的 愛侶
 ~ cam4 zaau2 do1 wan1 jau4 dik1 oi3 leoi5
@@ -56,7 +56,7 @@ note: 香港場特別獻唱廣東話版，附上粵語拼音方便全場溫柔�
 ~ ngo5 wai6 nei5 se2 wai6 nei5 zeoi1
 
 情人為何像流水 搜索幸福
-~ cing4 jan4 wai4 ho4 zoeng6 lau4 seoi2 sau1 sok3 hang6 fuk1
+~ cing4 jan4 wai4 ho4 zoeng6 lau4 seoi2 sau2 sok3 hang6 fuk1
 
 可不可以躺下來寄居
 ~ ho2 bat1 ho2 ji5 tong2 haa6 loi4 gei3 geoi1
@@ -96,7 +96,7 @@ note: 香港場特別獻唱廣東話版，附上粵語拼音方便全場溫柔�
 ~ ngo5 wai6 nei5 se2 ngo5 wai6 nei5 zeoi1
 
 情人為何像流水 搜索幸福
-~ cing4 jan4 wai4 ho4 zoeng6 lau4 seoi2 sau1 sok3 hang6 fuk1
+~ cing4 jan4 wai4 ho4 zoeng6 lau4 seoi2 sau2 sok3 hang6 fuk1
 
 可不可以躺下來寄居
 ~ ho2 bat1 ho2 ji5 tong2 haa6 loi4 gei3 geoi1
