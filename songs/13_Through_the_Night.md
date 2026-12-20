@@ -13,7 +13,7 @@ note: 韓文原版《夜信》全曲廣東話空耳，適合安可及靜謐燈�
 ---
 
 이 밤 그날의 반딧불을 당신의
-> 依 泵 姑拿咧 班跌布嚕 當時呢
+> 依 泵 姑拿咧 班跌Boo嚕 當時呢
 ~ i bam geu-na-rui ban-dit-bu-reul dang-si-nui
 
 창 가까이 보낼게요
@@ -21,17 +21,17 @@ note: 韓文原版《夜信》全曲廣東話空耳，適合安可及靜謐燈�
 ~ chang ga-kka-i bo-nael-ge-yo
 
 사랑한다는 말이에요
-> 沙朗很打能 麻理欸喲
+> 沙朗很打能 麻哩A喲
 ~ sa-rang-han-da-neun ma-ri-e-yo
 
 ===
 
 나 우리의 첫 입맞춤을 떠올려
-> 拿 烏理欸 撮 掩抹儲門 多哦囉
+> 拿 烏哩A 撮 掩抹儲門 多哦囉
 ~ na u-ri-ui cheot im-mat-chu-meul tteo-ol-lyeo
 
 그럼 언제든 눈을 감고
-> 姑淋 安姐敦 奴能 感哥
+> 姑淋 安姐敦 努能 感哥
 ~ geu-reom eon-je-deun nu-neul gam-go
 
 가장 먼 곳으로 가요
@@ -41,47 +41,47 @@ note: 韓文原版《夜信》全曲廣東話空耳，適合安可及靜謐燈�
 ===
 
 난 파도가 머물던
-> 難 怕多家 摸舞敦
+> 難 怕多家 摸Moo敦
 ~ nan pa-do-ga meo-mul-deon
 
 모래 위에 적힌 글씨처럼
-> 摸咧 We欸 左Kin 姑時初淋
+> 摸咧 We A 左Kin 姑時初淋
 ~ mo-rae wi-e jeo-kin geul-ssi-cheo-reom
 
 그대가 멀리 사라져 버릴 것 같아
-> 姑爹家 摸理 沙啦左 波理 割 家他
+> 姑爹家 摸哩 沙啦左 波哩 葛 家他
 ~ geu-dae-ga meol-li sa-ra-jyeo beo-ril geot ga-ta
 
 늘 그리워, 그리워
-> 奴 姑理喎, 姑理喎
+> 努 姑哩喎, 姑哩喎
 ~ neul geu-ri-wo, geu-ri-wo
 
 ===
 
 여기 내 마음속에 모든 말을
-> 喲機 呢 麻暗梳嘅 摸敦 麻鄰
+> 喲嘰 呢 麻音梳嘅 摸敦 麻鄰
 ~ yeo-gi nae ma-eum-so-ge mo-deun ma-reul
 
 다 꺼내어 줄 순 없지만
-> 打 哥呢哦 朱 孫 噏知慢
+> 打 哥呢哦 朱 孫 Up 知慢
 ~ da kkeo-nae-eo jul sun eop-ji-man
 
 사랑한다는 말이에요
-> 沙朗很打能 麻理欸喲
+> 沙朗很打能 麻哩A喲
 ~ sa-rang-han-da-neun ma-ri-e-yo
 
 ===
 
 어떻게 나에게
-> 哦多Ke 拿欸嘅
+> 哦多Ke 拿A嘅
 ~ eo-tteo-ke na-e-ge
 
 그대란 행운이 온 걸까
-> 姑爹蘭 行烏尼 安 哥家
+> 姑爹蘭 行烏Ni 安 哥家
 ~ geu-dae-ran haeng-u-ni on geol-kka
 
 지금 우리 함께 있다면
-> 知金 烏理 喊嘅 一打面
+> 知金 烏哩 含嘅 一打文
 ~ ji-geum u-ri ham-kke it-da-myeon
 
 아, 얼마나 좋을까요
@@ -91,29 +91,29 @@ note: 韓文原版《夜信》全曲廣東話空耳，適合安可及靜謐燈�
 ===
 
 난 파도가 머물던
-> 難 怕多家 摸舞敦
+> 難 怕多家 摸Moo敦
 ~ nan pa-do-ga meo-mul-deon
 
 모래 위에 적힌 글씨처럼
-> 摸咧 We欸 左Kin 姑時初淋
+> 摸咧 We A 左Kin 姑時初淋
 ~ mo-rae wi-e jeo-kin geul-ssi-cheo-reom
 
 그대가 멀리 사라져 버릴 것 같아
-> 姑爹家 摸理 沙啦左 波理 割 家他
+> 姑爹家 摸哩 沙啦左 波哩 葛 家他
 ~ geu-dae-ga meol-li sa-ra-jyeo beo-ril geot ga-ta
 
 또 그리워 더 그리워
-> 都 姑理喎 多 姑理喎
+> 都 姑哩喎 多 姑哩喎
 ~ tto geu-ri-wo deo geu-ri-wo
 
 ===
 
 나의 일기장 안에 모든 말을
-> 拿欸 依機壯 阿呢 摸敦 麻鄰
+> 拿A 依嘰壯 阿呢 摸敦 麻鄰
 ~ na-ui il-gi-jang a-ne mo-deun ma-reul
 
 다 꺼내어 줄 순 없지만
-> 打 哥呢哦 朱 孫 噏知慢
+> 打 哥呢哦 朱 孫 Up 知慢
 ~ da kkeo-nae-eo jul sun eop-ji-man
 
 사랑한다는 말
@@ -123,7 +123,7 @@ note: 韓文原版《夜信》全曲廣東話空耳，適合安可及靜謐燈�
 ===
 
 이 밤 그날의 반딧불을 당신의
-> 依 泵 姑拿咧 班跌布嚕 當時呢
+> 依 泵 姑拿咧 班跌Boo嚕 當時呢
 ~ i bam geu-na-rui ban-dit-bu-reul dang-si-nui
 
 창 가까이 띄울게요
@@ -131,5 +131,5 @@ note: 韓文原版《夜信》全曲廣東話空耳，適合安可及靜謐燈�
 ~ chang ga-kka-i ttui-ul-ge-yo
 
 좋은 꿈이길 바라요
-> 早恩 姑美機 巴啦喲
+> 早恩 姑Me嘰 巴啦喲
 ~ jo-eun kku-mi-gil ba-ra-yo
