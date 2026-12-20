@@ -42,11 +42,11 @@ note: 大量英文和應句及副歌 Let's go haul / (아이유!) / (우리가 �
 ===
 
 저녁 일곱시
-> 左弱 依急時
+> 左約 依急時
 ~ jeo-nyeok il-gop-si
 
 노을의 팔레트
-> 奴烏呢 怕呢吐
+> 路烏呢 怕呢兔
 ~ no-eu-rui pal-le-teu
 
 {(I need it, course}
@@ -59,7 +59,7 @@ note: 大量英文和應句及副歌 Let's go haul / (아이유!) / (우리가 �
 ~ ga-seum teo-jil deut
 
 내 이름을 외치는 목소리 {(아이유!)}
-> 呢 依理舞 為痴能 木梳理 {(阿依U!)}
+> 呢 依嚕Moo 為次能 木梳哩 {(阿依U!)}
 ~ nae i-reu-meul oe-chi-neun mok-so-ri {(a-i-yu!)}
 
 (Oh it's so worth
@@ -72,7 +72,7 @@ It's more than what what)
 ~ ppae-go-ki jeo-geun {wish list}
 
 빠짐없이 가질 때까지
-> 霸佔鴨思 加知 爹加知
+> 巴佔 Up 時 加知 爹加知
 ~ ppa-ji-meop-si ga-jil ttae-kka-ji
 
 (Take what you want
@@ -81,7 +81,7 @@ No matter who calls you a freak)
 ===
 
 설명할 필요 {없어}
-> 梳明哈 皮喲 {鴨梳}
+> 梳明哈 P喲 {Up 梳}
 ~ seol-myeong-hal pi-ryo {eop-seo}
 
 나 그때와는 다른 걸 {원해, 원해}
@@ -93,7 +93,7 @@ No matter who calls you a freak)
 {Let's go haul}
 
 더 미어터질 만큼 다 채워
-> 多 美哦拖知 慢襟 打 車喎
+> 多 Me哦拖知 慢襟 打 車喎
 ~ deo mi-eo-teo-jil man-keum da chae-wo
 
 [01:10]{(아이유!)}
@@ -103,7 +103,7 @@ No matter who calls you a freak)
 {Look around}
 
 시간은 짧아 더 빨리 가져
-> 思加能 齋巴 多 巴理 加左
+> 思加能 齋巴 多 巴哩 加左
 ~ si-ga-neun jjal-ba deo ppal-li ga-jyeo
 
 ===
@@ -116,23 +116,23 @@ No matter who calls you a freak)
 {Go Make your own}
 
 가지러 태어난 것처럼
-> 加知羅 太哦難 割初冧
+> 加知羅 太哦難 葛初冧
 ~ ga-ji-reo tae-eo-nan geot-cheo-reom
 
 이 샵은 문 닫지 않아 늘, 영원히
-> 依 沙賓 門 達知 阿拿 奴, 雍換希
+> 依 沙賓 門 達知 阿拿 努, 雍換Hee
 ~ i sya-beun mun dat-ji a-na neul, yeong-won-hi
 
 ===
 
 {(우리가 가질게 아!이!유!)}
-> {(烏理加 加知嘅 阿!依!U!)}
+> {(烏哩加 加知嘅 阿!依!U!)}
 ~ {(u-ri-ga ga-jil-ge a!i!yu!)}
 
 ===
 
 마지막 소절 숨의 첫모금
-> 媽知擘 梳左 蘇咩 親摸金
+> 媽知擘 梳左 Sue咩 親摸金
 ~ ma-ji-mak so-jeol su-mui cheon-mo-geum
 
 {(It's time to show}
@@ -141,11 +141,11 @@ No matter who calls you a freak)
 ===
 
 승리를 앞둔
-> 升尼鄰 鴨頓
+> 升Ni鄰 鴨頓
 ~ seung-ni-reul ap-dun
 
 마음이 달릴 때 내는 소리
-> 媽烏美 打理 爹 呢能 梳理
+> 媽烏Me 打哩 爹 呢能 梳哩
 ~ ma-eu-mi dal-lil ttae nae-neun so-ri
 
 {(It's time to go}
@@ -154,11 +154,11 @@ No matter who calls you a freak)
 ===
 
 내게는 없어 {plan B}
-> 呢嘅能 鴨梳 {plan B}
+> 呢嘅能 Up 梳 {plan B}
 ~ nae-ge-neun eop-seo {plan B}
 
 모조리 내 것이 될 때까지
-> 摸早理 呢 哥思 堆 爹加知
+> 摸早哩 呢 哥思 堆 爹加知
 ~ mo-jo-ri nae geo-si doel ttae-kka-ji
 
 (Take what you want
@@ -167,7 +167,7 @@ No matter who puts down your greed)
 ===
 
 적당히로는 {안돼}
-> 作當希羅能 {晏爹}
+> 作當Hee羅能 {晏爹}
 ~ jeok-dang-hi-ro-neun {an-dwae}
 
 난 훨씬 더 대담한 걸 {원해, 원해}
@@ -181,7 +181,7 @@ No matter who puts down your greed)
 ~ {Let's go haul (歡呼)}
 
 더 미어터질 만큼 다 채워 {(아이유!)}
-> 多 美哦拖知 慢襟 打 車喎 {(阿依U!)}
+> 多 Me哦拖知 慢襟 打 車喎 {(阿依U!)}
 ~ deo mi-eo-teo-jil man-keum da chae-wo {(a-i-yu!)}
 
 {Look around (함성)}
@@ -189,7 +189,7 @@ No matter who puts down your greed)
 ~ {Look around (歡呼)}
 
 시간은 짧아 더 빨리 가져
-> 思加能 齋巴 多 巴理 加左
+> 思加能 齋巴 多 巴哩 加左
 ~ si-ga-neun jjal-ba deo ppal-li ga-jyeo
 
 이 샵은 문 닫지 않아, {봐}
@@ -199,13 +199,13 @@ No matter who puts down your greed)
 ===
 
 필요 없는 건 없어
-> 皮喲 暗能 幹 鴨梳
+> P喲 啱能 幹 Up 梳
 ~ pi-ryo eom-neun geon eop-seo
 
 for ma {Victory}, even your {jealousy}
 
 나 이제껏 모르던 세상을 욕심 내볼래 {(함성)}
-> 拿 依姐割 摸嚕頓 些生烏 欲深 呢波呢 {(歡呼)}
+> 拿 依姐葛 摸嚕頓 些生烏 玉深 呢波呢 {(歡呼)}
 ~ na i-je-kkeot mo-reu-deon se-sang-eul yok-sim nae-bol-lae {(歡呼)}
 
 ===
@@ -213,14 +213,14 @@ for ma {Victory}, even your {jealousy}
 {Let's go haul}
 
 더 미어터질 만큼 다 채워 {(아이유!)}
-> 多 美哦拖知 慢襟 打 車喎 {(阿依U!)}
+> 多 Me哦拖知 慢襟 打 車喎 {(阿依U!)}
 ~ deo mi-eo-teo-jil man-keum da chae-wo {(a-i-yu!)}
 
 {Look around} {(함성)}
 > {Look around} {(歡呼)}
 
 시간은 짧아 더 빨리 가져
-> 思加能 齋巴 多 巴理 加左
+> 思加能 齋巴 多 巴哩 加左
 ~ si-ga-neun jjal-ba deo ppal-li ga-jyeo
 
 ===
@@ -233,11 +233,11 @@ for ma {Victory}, even your {jealousy}
 {Go Make your own}
 
 가지러 태어난 것처럼 {(다 가져!)}
-> 加知羅 太哦難 割初冧 {(打 加左!)}
+> 加知羅 太哦難 葛初冧 {(打 加左!)}
 ~ ga-ji-reo tae-eo-nan geot-cheo-reom {(da ga-jyeo!)}
 
 이 샵은 문 닫지 않아 늘, 영원히
-> 依 沙賓 門 達知 阿拿 奴, 雍換希
+> 依 沙賓 門 達知 阿拿 努, 雍換Hee
 ~ i sya-beun mun dat-ji a-na neul, yeong-won-hi
 
 {(아!이!유!) (함성)}

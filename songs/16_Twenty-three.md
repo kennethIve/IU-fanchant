@@ -17,7 +17,7 @@ note: 開場 00:02 喊 아이유、Question 及「지금 이대로 여왕(女王
 ~ {a-i-yu}
 
 I'm twenty three 난 수수께끼 {Question}
-> I'm twenty three 難 數數嘅機 {Question}
+> I'm twenty three 難 Sue Sue 嘅嘰 {Question}
 ~ I'm twenty three nan su-su-kke-kki {Question}
 
 뭐게요 맞혀봐요 {(아이유!)}
@@ -25,7 +25,7 @@ I'm twenty three 난 수수께끼 {Question}
 ~ mwo-ge-yo ma-chyeo-bwa-yo {(a-i-yu!)}
 
 I'm twenty three 틀리지 말기 {Because}
-> I'm twenty three 兔理知 麻機 {Because}
+> I'm twenty three 兔哩知 麻嘰 {Because}
 ~ I'm twenty three teul-li-ji mal-gi {Because}
 
 난 몹시 예민해요 맞혀봐
@@ -35,25 +35,25 @@ I'm twenty three 틀리지 말기 {Because}
 ===
 
 한 떨기 {스물셋} 좀 아가씨 태가 나네
-> 慳 多機 {思舞Set} 莊 阿加思 太加 拿呢
+> 慳 多嘰 {思Moo Set} 莊 阿加思 太加 拿呢
 ~ han tteol-gi {seu-mul-set} jom a-ga-ssi tae-ga na-ne
 
 다 큰 척해도 적당히 믿어줘요
-> 打 勤 初茄都 作當希 美多左喲
+> 打 勤 初茄都 作當Hee Me多左喲
 ~ da keun cheo-kae-do jeok-dang-hi mi-deo-jwo-yo
 
 얄미운 {스물셋} 아직 한참 멀었다 얘
-> 也美換 {思舞Set} 阿職 慳參 摸律打 耶
+> 也Me換 {思Moo Set} 阿職 慳參 摸律打 耶
 ~ yal-mi-un {seu-mul-set} a-jik han-cham meo-reot-da yae
 
 덜 자란 척해도 대충 속아줘요
-> 多 渣蘭 初茄都 爹充 梳加左喲
+> 多 揸蘭 初茄都 爹充 梳加左喲
 ~ deol ja-ran cheo-kae-do dae-chung so-ga-jwo-yo
 
 ===
 
 난, 그래 확실히 ~~지금이 좋아요~~
-> 難, 古呢 惑思理 ~~知古美 早蛙喲~~
+> 難, 古呢 獲思哩 ~~知古Me 早蛙喲~~
 ~ nan, geu-rae hwak-sil-hi ~~ji-geu-mi jo-a-yo~~
 
 {아이유 좋아요}
@@ -71,29 +71,29 @@ I'm twenty three 틀리지 말기 {Because}
 ~ a al-ge-sseo-yo na-neun sa-rang-i ha-go si-peo
 
 아니 돈이나 많이 벌래 맞혀봐
-> 阿尼 都尼拿 媽尼 波呢 媽初巴
+> 阿Ni 都Ni拿 媽Ni 波呢 媽初巴
 ~ a-ni do-ni-na ma-ni beol-lae ma-chyeo-bwa
 
 ===
 
 {어느} {쪽이게?}
-> {哦奴} {左機嘅?}
+> {哦努} {左嘰嘅?}
 ~ {eo-neu} {jjo-gi-ge?}
 
 얼굴만 보면 몰라
-> 哦古慢 波綿 摸啦
+> 哦古慢 波文 摸啦
 ~ eol-gul-man bo-myeon mol-la
 
 속마음과 다른 표정을 짓는 일
-> 宋媽暗瓜 打鄰 飄莊烏 珍能 依
+> 宋媽音瓜 打鄰 飄莊烏 珍能 依
 ~ song-ma-eum-gwa da-reun pyo-jeong-eul jin-neun il
 
 아주 간단하거든
-> 阿主 幹單哈哥頓
+> 阿主 簡單哈哥頓
 ~ a-ju gan-dan-ha-geo-deun
 
 {어느 쪽이게?}
-> {哦奴 左機嘅?}
+> {哦努 左嘰嘅?}
 ~ {eo-neu jjo-gi-ge?}
 
 사실은 나도 몰라
@@ -101,21 +101,21 @@ I'm twenty three 틀리지 말기 {Because}
 ~ sa-si-reun na-do mol-la
 
 애초에 나는
-> 誒初誒 拿能
+> A初A 拿能
 ~ ae-cho-e na-neun
 
 단 한 줄의 거짓말도 쓴 적이 없거든
-> 單 慳 主呢 哥珍馬都 身 左機 鴨哥頓
+> 單 慳 主呢 哥珍馬都 身 左嘰 Up 哥頓
 ~ dan han ju-rui geo-jin-mal-do sseun jeo-gi eop-geo-deun
 
 ===
 
 여우인 {척,} 하는 곰인 {척,}
-> 喲烏因 {Chock,} 哈能 古綿 {Chock,}
+> 喲烏因 {卓,} 哈能 古綿 {卓,}
 ~ yeo-u-in {cheok,} ha-neun go-min {cheok,}
 
 하는 여우 아니{면}
-> 哈能 喲烏 阿尼{綿}
+> 哈能 喲烏 阿Ni{文}
 ~ ha-neun yeo-u a-ni-{myeon}
 
 아예 다른 {거}
@@ -125,7 +125,7 @@ I'm twenty three 틀리지 말기 {Because}
 ===
 
 {어느 쪽이게?}
-> {哦奴 左機嘅?}
+> {哦努 左嘰嘅?}
 ~ {eo-neu jjo-gi-ge?}
 
 뭐든 한 쪽을 골라
@@ -133,45 +133,45 @@ I'm twenty three 틀리지 말기 {Because}
 ~ mwo-deun han jjo-geul gol-la
 
 색안경 안에 비춰지는 거 뭐 이제 익숙하거든
-> 些間景 阿呢 比初知能 哥 摸 依姐 益數卡哥頓
+> 些間景 阿呢 B初知能 哥 摸 依姐 益Sue卡哥頓
 ~ sae-gan-gyeong a-ne bi-chwo-ji-neun geo mwo i-je ik-su-ka-geo-deun
 
 ===
 
 [01:57] {아.이.유.의.스.물.셋 Check it out}
-> {阿.依.U.誒.思.舞.Set Check it out}
+> {阿.依.U.A.思.Moo.Set Check it out}
 ~ {a.i.yu.ui.seu.mul.set Check it out}
 
 ===
 
 겁나는 게 없어요 엉망으로 굴어도
-> 甘拿能 嘅 鴨梳喲 昂盲烏羅 古羅都
+> 甘拿能 嘅 Up 梳喲 昂芒烏羅 古羅都
 ~ geom-na-neun ge eop-seo-yo eong-mang-eu-ro gu-reo-do
 
 사람들은 내게 매일 친절해요
-> 沙攬都鄰 呢嘅 咩依 千左Hea喲
+> 沙攬等鄰 呢嘅 咩依 千左Hea喲
 ~ sa-ram-deu-reun nae-ge mae-il chin-jeol-hae-yo
 
 인사하는 저 여자 모퉁이를 돌고도
-> 因沙哈能 左 喲渣 摸桶依鄰 多高都
+> 因沙哈能 左 喲揸 摸桶依鄰 多高都
 ~ in-sa-ha-neun jeo yeo-ja mo-tung-i-reul dol-go-do
 
 아직 웃고 있을까 늘 불안해요
-> 阿職 鬱高 依思加 奴 布蘭Hea喲
+> 阿職 屋高 依思加 努 Boo蘭Hea喲
 ~ a-jik ut-go i-sseul-kka neul bu-ran-hae-yo
 
 ===
 
 난, 영원히 아이로 남고 싶어요
-> 難, 雍換希 阿依羅 南高 詩破喲
+> 難, 雍換Hee 阿依羅 南高 詩破喲
 ~ nan, yeong-won-hi a-i-ro nam-go si-peo-yo
 
 {아니, 아니} 물기 있는 여자가 될래요
-> {阿尼, 阿尼} 舞機 因能 喲渣加 堆呢喲
+> {阿Ni, 阿Ni} Moo嘰 因能 喲揸加 堆呢喲
 ~ {a-ni, a-ni} mul-gi in-neun yeo-ja-ga doel-lae-yo
 
 아 정했어요 난 죽은 듯이 살래요
-> 阿 莊Hea梳喲 難 主根 都思 沙呢喲
+> 阿 莊Hea梳喲 難 主根 等思 沙呢喲
 ~ a jeong-hae-sseo-yo nan ju-geun deu-si sal-lae-yo
 
 아냐, 다 뒤집어 볼래 맞혀봐
@@ -181,23 +181,23 @@ I'm twenty three 틀리지 말기 {Because}
 ===
 
 {어느 쪽이게?}
-> {哦奴 左機嘅?}
+> {哦努 左嘰嘅?}
 ~ {eo-neu jjo-gi-ge?}
 
 얼굴만 보면 몰라
-> 哦古慢 波綿 摸啦
+> 哦古慢 波文 摸啦
 ~ eol-gul-man bo-myeon mol-la
 
 속마음과 다른 표정을 짓는 일
-> 宋媽暗瓜 打鄰 飄莊烏 珍能 依
+> 宋媽音瓜 打鄰 飄莊烏 珍能 依
 ~ song-ma-eum-gwa da-reun pyo-jeong-eul jin-neun il
 
 아주 간단하거든
-> 阿主 幹單哈哥頓
+> 阿主 簡單哈哥頓
 ~ a-ju gan-dan-ha-geo-deun
 
 {어느 쪽이게?}
-> {哦奴 左機嘅?}
+> {哦努 左嘰嘅?}
 ~ {eo-neu jjo-gi-ge?}
 
 사실은 나도 몰라
@@ -205,21 +205,21 @@ I'm twenty three 틀리지 말기 {Because}
 ~ sa-si-reun na-do mol-la
 
 애초에 나는 단 한 줄의
-> 誒初誒 拿能 單 慳 主呢
+> A初A 拿能 單 慳 主呢
 ~ ae-cho-e na-neun dan han ju-rui
 
 거짓말도 쓴 적이 없거든
-> 哥珍馬都 身 左機 鴨哥頓
+> 哥珍馬都 身 左嘰 Up 哥頓
 ~ geo-jin-mal-do sseun jeo-gi eop-geo-deun
 
 ===
 
 여우인 {척,} 하는 곰인 {척,}
-> 喲烏因 {Chock,} 哈能 古綿 {Chock,}
+> 喲烏因 {卓,} 哈能 古綿 {卓,}
 ~ yeo-u-in {cheok,} ha-neun go-min {cheok,}
 
 하는 여우 아니{면}
-> 哈能 喲烏 阿尼{綿}
+> 哈能 喲烏 阿Ni{文}
 ~ ha-neun yeo-u a-ni-{myeon}
 
 아예 다른 {거}
@@ -229,7 +229,7 @@ I'm twenty three 틀리지 말기 {Because}
 ===
 
 {어느 쪽이게?}
-> {哦奴 左機嘅?}
+> {哦努 左嘰嘅?}
 ~ {eo-neu jjo-gi-ge?}
 
 뭐든 한쪽을 골라
@@ -237,25 +237,25 @@ I'm twenty three 틀리지 말기 {Because}
 ~ mwo-deun han-jjo-geul gol-la
 
 색안경 안에 비춰지는 거 뭐 이제 익숙하거든
-> 些間景 阿呢 比初知能 哥 摸 依姐 益數卡哥頓
+> 些間景 阿呢 B初知能 哥 摸 依姐 益Sue卡哥頓
 ~ sae-gan-gyeong a-ne bi-chwo-ji-neun geo mwo i-je ik-su-ka-geo-deun
 
 ===
 
 난 당신 맘에 들고 싶어요 {(아이유)}
-> 難 當先 媽咩 都高 詩破喲 {(阿依U)}
+> 難 當先 媽咩 等高 詩破喲 {(阿依U)}
 ~ nan dang-sin ma-me deul-go si-peo-yo {(a-i-yu)}
 
 아주 살짝만 얄밉게 해도 돼요? {(스물셋)}
-> 阿主 沙莊慢 也美嘅 Hea都 爹喲? {(思舞Set)}
+> 阿主 沙莊慢 也Me嘅 Hea都 爹喲? {(思Moo Set)}
 ~ a-ju sal-jjang-man yal-mip-ge hae-do dwae-yo? {(seu-mul-set)}
 
 난 당신 맘에 들고 싶어요
-> 難 當先 媽咩 都高 詩破喲
+> 難 當先 媽咩 等高 詩破喲
 ~ nan dang-sin ma-me deul-go si-peo-yo
 
 자기 머리 꼭대기 위에서 놀아도 돼요?
-> 渣機 摸理 谷爹機 We誒梳 奴啦都 爹喲?
+> 揸嘰 摸哩 谷爹嘰 We A梳 露啦都 爹喲?
 ~ ja-gi meo-ri kkok-dae-gi wi-e-seo no-ra-do dwae-yo?
 
 맞혀봐
@@ -265,23 +265,23 @@ I'm twenty three 틀리지 말기 {Because}
 ===
 
 {어느 쪽이게?}
-> {哦奴 左機嘅?}
+> {哦努 左嘰嘅?}
 ~ {eo-neu jjo-gi-ge?}
 
 얼굴만 보면 몰라
-> 哦古慢 波綿 摸啦
+> 哦古慢 波文 摸啦
 ~ eol-gul-man bo-myeon mol-la
 
 속마음과 다른 표정을 짓는 일
-> 宋媽暗瓜 打鄰 飄莊烏 珍能 依
+> 宋媽音瓜 打鄰 飄莊烏 珍能 依
 ~ song-ma-eum-gwa da-reun pyo-jeong-eul jin-neun il
 
 아주 간단하거든
-> 阿主 幹單哈哥頓
+> 阿主 簡單哈哥頓
 ~ a-ju gan-dan-ha-geo-deun
 
 {어느 쪽이게?}
-> {哦奴 左機嘅?}
+> {哦努 左嘰嘅?}
 ~ {eo-neu jjo-gi-ge?}
 
 사실은 나도 몰라
@@ -289,21 +289,21 @@ I'm twenty three 틀리지 말기 {Because}
 ~ sa-si-reun na-do mol-la
 
 애초에 나는 단 한 줄의
-> 誒初誒 拿能 單 慳 主呢
+> A初A 拿能 單 慳 主呢
 ~ ae-cho-e na-neun dan han ju-rui
 
 거짓말도 쓴 적이 없거든
-> 哥珍馬都 身 左機 鴨哥頓
+> 哥珍馬都 身 左嘰 Up 哥頓
 ~ geo-jin-mal-do sseun jeo-gi eop-geo-deun
 
 ===
 
 여우인 {척,} 하는 곰인 {척,}
-> 喲烏因 {Chock,} 哈能 古綿 {Chock,}
+> 喲烏因 {卓,} 哈能 古綿 {卓,}
 ~ yeo-u-in {cheok,} ha-neun go-min {cheok,}
 
 하는 여우 아니{면}
-> 哈能 喲烏 阿尼{綿}
+> 哈能 喲烏 阿Ni{文}
 ~ ha-neun yeo-u a-ni-{myeon}
 
 아예 다른 {거}
@@ -313,7 +313,7 @@ I'm twenty three 틀리지 말기 {Because}
 ===
 
 {어느 쪽이게?}
-> {哦奴 左機嘅?}
+> {哦努 左嘰嘅?}
 ~ {eo-neu jjo-gi-ge?}
 
 뭐든 한쪽을 골라
@@ -321,5 +321,5 @@ I'm twenty three 틀리지 말기 {Because}
 ~ mwo-deun han-jjo-geul gol-la
 
 색안경 안에 비춰지는 거 뭐 이제 익숙하거든
-> 些間景 阿呢 比初知能 哥 摸 依姐 益數卡哥頓
+> 些間景 阿呢 B初知能 哥 摸 依姐 益Sue卡哥頓
 ~ sae-gan-gyeong a-ne bi-chwo-ji-neun geo mwo i-je ik-su-ka-geo-deun

@@ -13,7 +13,7 @@ note: 開場氣氛必練！注意句尾括號回音應援（위로、싫어、�
 ---
 
 내가 누울 자린 아마도
-> 呢家 奴烏 渣連 阿媽都
+> 呢家 努烏 揸連 阿媽都
 ~ nae-ga nu-ul ja-rin a-ma-do
 
 한참 더 위로 {(위로)}
@@ -21,21 +21,21 @@ note: 開場氣氛必練！注意句尾括號回音應援（위로、싫어、�
 ~ han-cham deo wi-ro {(wi-ro)}
 
 아니 적당히 미끈한 곳에
-> 阿尼 作當希 美根慳 高些
+> 阿Ni 作當Hee Me根慳 高些
 ~ a-ni jeok-dang-hi mi-kkeun-han go-se
 
 뿌리내리긴 싫어 {(싫어)}
-> 布理呢理堅 時囉 {(時囉)}
+> Boo哩呢哩堅 時囉 {(時囉)}
 ~ ppu-ri-nae-ri-gin si-reo {(si-reo)}
 
 ===
 
 내 뒤로 착착 따라붙어
-> 呢 對囉 拆拆 打啦布拖
+> 呢 對囉 拆拆 打啦Boo拖
 ~ nae dwi-ro chak-chak tta-ra-bu-teo
 
 다 예쁘게 줄 지어 {(줄 지어)}
-> 打 嘢布嘅 豬 知哦 {(豬 知哦)}
+> 打 嘢Boo嘅 豬 知哦 {(豬 知哦)}
 ~ da ye-ppeu-ge jul ji-eo {(jul ji-eo)}
 
 Um, What a tiny leader {(lea, leader)}
@@ -43,7 +43,7 @@ Um, What a tiny leader {(lea, leader)}
 ===
 
 아슬아슬히 {나는}
-> 阿斯啦斯希 {拿能}
+> 阿斯啦斯Hee {拿能}
 ~ a-seu-ra-seul-hi {na-neun}
 
 홀씨 하나 {또 다른}
@@ -51,7 +51,7 @@ Um, What a tiny leader {(lea, leader)}
 ~ hol-ssi ha-na {tto da-reun}
 
 길을 향해서
-> 機囉 香Hea梳
+> 嘰囉 香Hea梳
 ~ gi-reul hyang-hae-seo
 
 Fly high to bloom
@@ -59,11 +59,11 @@ Fly high to bloom
 ===
 
 혹시 나의 안부를
-> 哭時 拿欸 晏布囉
+> 學時 拿A 晏Boo囉
 ~ hok-si na-ui an-bu-reul
 
 묻는 누군가
-> 門能 奴君家
+> 門能 努君家
 ~ mun-neun nu-gun-ga
 
 있거든 전해줘
@@ -83,7 +83,7 @@ Fly high to bloom
 ~ nal tta-ra, {gonna go to win}
 
 날 따라, 날아가 꼭대기루
-> 乃 打啦, 拿啦家 谷爹機嚕
+> 乃 打啦, 拿啦家 谷爹嘰嚕
 ~ nal tta-ra, na-ra-ga kkok-dae-gi-ru
 
 You say, {'후'}
@@ -123,33 +123,33 @@ You say, {'후'}
 ===
 
 다 날 볼 수 있게 날아 줄게 한가운데
-> 打 乃 保 數 依嘅 拿啦 豬嘅 慳家溫爹
+> 打 乃 保 Sue 依嘅 拿啦 豬嘅 慳家溫爹
 ~ da nal bol su it-ge na-ra jul-ge han-ga-un-de
 
 시력을 위해 꼭 지참해 니 sunglass
-> 時囉姑 WeHea 谷 知參Hea 尼 sunglass
+> 時囉姑 WeHea 谷 知參Hea Ni sunglass
 ~ si-ryeo-geul wi-hae kkok ji-cham-hae ni sunglass
 
 올려보면 {눈부셔}
-> 奧囉保面 {嫩布梳}
+> 奧囉保文 {嫩Boo梳}
 ~ ol-lyeo-bo-myeon {nun-bu-syeo}
 
 고소공포 하나도 {안 무셔}
-> 高梳公破 哈拿都 {晏 舞梳}
+> 高梳公坡 哈拿都 {晏 Moo梳}
 ~ go-so-gong-po ha-na-do {an mu-syeo}
 
 ===
 
 따가운 태양과 무지 가까운 거리
-> 打家溫 太洋瓜 舞知 家家溫 哥理
+> 打家溫 太洋瓜 Moo知 家家溫 哥哩
 ~ tta-ga-un tae-yang-gwa mu-ji ga-kka-un geo-ri
 
 까지 올라가 난 무심히 내려보리
-> 家知 奧啦家 難 舞閃希 呢囉保理
+> 家知 奧啦家 難 Moo閃Hee 呢囉保哩
 ~ kka-ji ol-la-ga nan mu-sim-hi nae-ryeo-bo-ri
 
 구름을 {골라타}
-> 姑嚕舞 {高啦他}
+> 姑嚕Moo {高啦他}
 ~ gu-reu-meul {gol-la-ta}
 
 간만에 {한바탕}
@@ -171,17 +171,17 @@ You say, {'후'}
 ~ hol-ssi ha-na {ga-pa-reun}
 
 바람을 타고
-> 巴啦舞 他高
+> 巴啦Moo 他高
 ~ ba-ra-meul ta-go
 
 Fly high to bloom
 
 혹시 나의 안부를
-> 哭時 拿欸 晏布囉
+> 學時 拿A 晏Boo囉
 ~ hok-si na-ui an-bu-reul
 
 묻는 누군가
-> 門能 奴君家
+> 門能 努君家
 ~ mun-neun nu-gun-ga
 
 있거든 전해줘
@@ -201,7 +201,7 @@ Fly high to bloom
 ~ nal tta-ra, {gonna go to win}
 
 날 따라, 날아가 꼭대기루
-> 乃 打啦, 拿啦家 谷爹機嚕
+> 乃 打啦, 拿啦家 谷爹嘰嚕
 ~ nal tta-ra, na-ra-ga kkok-dae-gi-ru
 
 You say, {'후'}
@@ -219,15 +219,15 @@ You say, {'후'}
 ===
 
 앞길이 만만치 않아도
-> 鴨機理 慢慢痴 阿拿都
+> 鴨嘰哩 萬萬次 阿拿都
 ~ ap-gi-ri man-man-chi a-na-do
 
 엄살은 뒤로 {(뒤로)}
-> 暗沙輪 對囉 {(對囉)}
+> 啱沙輪 對囉 {(對囉)}
 ~ eom-sa-reun dwi-ro {(dwi-ro)}
 
 내 선택이야 늘 그랬듯이
-> 呢 筍太機呀 奴 姑咧都時
+> 呢 筍太嘰呀 努 姑咧嘟時
 ~ nae seon-tae-gi-ya neul geu-raet-deu-si
 
 쉬울 확률은 zero {(zero)}
@@ -239,7 +239,7 @@ You say, {'후'}
 ~ na-meun geo tal-tal teo-reo-jul-ge
 
 모두 행운을 빌어 {(빌어)}
-> 無都 慶烏奴 比囉 {(比囉)}
+> 摸嘟 慶烏露 B囉 {(B囉)}
 ~ mo-du haeng-u-neul bi-reo {(bi-reo)}
 
 구태여 인사하고 갈래
